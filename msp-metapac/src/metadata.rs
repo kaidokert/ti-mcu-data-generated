@@ -71,7 +71,10 @@ pub struct GroupInterrupt {
 
 #[derive(Debug, Eq, PartialEq, Clone, Copy)]
 pub struct DmaChannel {
-    /// The number of the dma channel.
+    /// DMA controller instance index (`0` for single-DMA MSPM0 or `DMA0`, `1` for `DMA1`).
+    pub dma: u8,
+
+    /// The hardware channel number within `dma`.
     pub number: u8,
 
     /// Whether this is a full or basic dma channel.

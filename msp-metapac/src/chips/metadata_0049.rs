@@ -2931,14 +2931,17 @@ pub(crate) static INTERRUPTS: &[Interrupt] = &[
 pub(crate) static INTERRUPT_GROUPS: &[InterruptGroup] = &[];
 pub(crate) static DMA_CHANNELS: &[DmaChannel] = &[
     DmaChannel {
+        dma: 0,
         number: 0,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 1,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 2,
         full: false,
     },
