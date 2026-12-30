@@ -1315,5 +1315,6 @@
     }
   },
   "adc_memctl": 4,
-  "adc_vrsel": 5
+  "adc_vrsel": 5,
+  "nvic_prio_bits": 2
 }

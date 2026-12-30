@@ -1,0 +1,8693 @@
+{
+  "name": "mspm33c3219",
+  "family": "mspm33c321x",
+  "datasheet_url": "https://www.ti.com/lit/gpn/mspm33c321a",
+  "reference_manual_url": "https://www.ti.com/lit/pdf/slau985",
+  "errata_url": "",
+  "memory": [
+    {
+      "name": "FLASH",
+      "length": 512,
+      "address": 268435456
+    },
+    {
+      "name": "RAM",
+      "length": 256,
+      "address": 805306368
+    }
+  ],
+  "packages": [
+    {
+      "name": "LQFP-100",
+      "chip": "mspm33c3219pfa",
+      "package": "PFA",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PC12"
+          ]
+        },
+        {
+          "position": "100",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PC15"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PC13"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PC14"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PC28"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PA3"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB0"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB1"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PB4"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PB5"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PB28"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PB29"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "PB30"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "PB31"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PC16"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PC17"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PC29"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "PC18"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "PC19"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "PA29"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PB10"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PB11"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PB12"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PB13"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "49",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "PA30"
+          ]
+        },
+        {
+          "position": "50",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "51",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "52",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "53",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "54",
+          "signals": [
+            "PA15"
+          ]
+        },
+        {
+          "position": "55",
+          "signals": [
+            "PA16"
+          ]
+        },
+        {
+          "position": "56",
+          "signals": [
+            "PC0"
+          ]
+        },
+        {
+          "position": "57",
+          "signals": [
+            "PC1"
+          ]
+        },
+        {
+          "position": "58",
+          "signals": [
+            "PC20"
+          ]
+        },
+        {
+          "position": "59",
+          "signals": [
+            "PC21"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "60",
+          "signals": [
+            "PC22"
+          ]
+        },
+        {
+          "position": "61",
+          "signals": [
+            "PC23"
+          ]
+        },
+        {
+          "position": "62",
+          "signals": [
+            "PC24"
+          ]
+        },
+        {
+          "position": "63",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "64",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "65",
+          "signals": [
+            "PC2"
+          ]
+        },
+        {
+          "position": "66",
+          "signals": [
+            "PC3"
+          ]
+        },
+        {
+          "position": "67",
+          "signals": [
+            "PC4"
+          ]
+        },
+        {
+          "position": "68",
+          "signals": [
+            "PC5"
+          ]
+        },
+        {
+          "position": "69",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "70",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "71",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "72",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "73",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "74",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "75",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "76",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "77",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "78",
+          "signals": [
+            "PC6"
+          ]
+        },
+        {
+          "position": "79",
+          "signals": [
+            "PC7"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "80",
+          "signals": [
+            "PC8"
+          ]
+        },
+        {
+          "position": "81",
+          "signals": [
+            "PC9"
+          ]
+        },
+        {
+          "position": "82",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "83",
+          "signals": [
+            "PB21"
+          ]
+        },
+        {
+          "position": "84",
+          "signals": [
+            "PB22"
+          ]
+        },
+        {
+          "position": "85",
+          "signals": [
+            "PB23"
+          ]
+        },
+        {
+          "position": "86",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "87",
+          "signals": [
+            "PC10"
+          ]
+        },
+        {
+          "position": "88",
+          "signals": [
+            "PC11"
+          ]
+        },
+        {
+          "position": "89",
+          "signals": [
+            "PC25"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "90",
+          "signals": [
+            "PC26"
+          ]
+        },
+        {
+          "position": "91",
+          "signals": [
+            "PC27"
+          ]
+        },
+        {
+          "position": "92",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "93",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "94",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "95",
+          "signals": [
+            "PB25"
+          ]
+        },
+        {
+          "position": "96",
+          "signals": [
+            "PB26"
+          ]
+        },
+        {
+          "position": "97",
+          "signals": [
+            "PB27"
+          ]
+        },
+        {
+          "position": "98",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "99",
+          "signals": [
+            "PA27"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LQFP-100",
+      "chip": "mspm33c3219pz",
+      "package": "PZ",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PC12"
+          ]
+        },
+        {
+          "position": "100",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PC15"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PC13"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PC14"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PC28"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PA3"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB0"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB1"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PB4"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PB5"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PB28"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PB29"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "PB30"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "PB31"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PC16"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PC17"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PC29"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "PC18"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "PC19"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "PA29"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PB10"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PB11"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PB12"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PB13"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "49",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "PA30"
+          ]
+        },
+        {
+          "position": "50",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "51",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "52",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "53",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "54",
+          "signals": [
+            "PA15"
+          ]
+        },
+        {
+          "position": "55",
+          "signals": [
+            "PA16"
+          ]
+        },
+        {
+          "position": "56",
+          "signals": [
+            "PC0"
+          ]
+        },
+        {
+          "position": "57",
+          "signals": [
+            "PC1"
+          ]
+        },
+        {
+          "position": "58",
+          "signals": [
+            "PC20"
+          ]
+        },
+        {
+          "position": "59",
+          "signals": [
+            "PC21"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "60",
+          "signals": [
+            "PC22"
+          ]
+        },
+        {
+          "position": "61",
+          "signals": [
+            "PC23"
+          ]
+        },
+        {
+          "position": "62",
+          "signals": [
+            "PC24"
+          ]
+        },
+        {
+          "position": "63",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "64",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "65",
+          "signals": [
+            "PC2"
+          ]
+        },
+        {
+          "position": "66",
+          "signals": [
+            "PC3"
+          ]
+        },
+        {
+          "position": "67",
+          "signals": [
+            "PC4"
+          ]
+        },
+        {
+          "position": "68",
+          "signals": [
+            "PC5"
+          ]
+        },
+        {
+          "position": "69",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "70",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "71",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "72",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "73",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "74",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "75",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "76",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "77",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "78",
+          "signals": [
+            "PC6"
+          ]
+        },
+        {
+          "position": "79",
+          "signals": [
+            "PC7"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "80",
+          "signals": [
+            "PC8"
+          ]
+        },
+        {
+          "position": "81",
+          "signals": [
+            "PC9"
+          ]
+        },
+        {
+          "position": "82",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "83",
+          "signals": [
+            "PB21"
+          ]
+        },
+        {
+          "position": "84",
+          "signals": [
+            "PB22"
+          ]
+        },
+        {
+          "position": "85",
+          "signals": [
+            "PB23"
+          ]
+        },
+        {
+          "position": "86",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "87",
+          "signals": [
+            "PC10"
+          ]
+        },
+        {
+          "position": "88",
+          "signals": [
+            "PC11"
+          ]
+        },
+        {
+          "position": "89",
+          "signals": [
+            "PC25"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "90",
+          "signals": [
+            "PC26"
+          ]
+        },
+        {
+          "position": "91",
+          "signals": [
+            "PC27"
+          ]
+        },
+        {
+          "position": "92",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "93",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "94",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "95",
+          "signals": [
+            "PB25"
+          ]
+        },
+        {
+          "position": "96",
+          "signals": [
+            "PB26"
+          ]
+        },
+        {
+          "position": "97",
+          "signals": [
+            "PB27"
+          ]
+        },
+        {
+          "position": "98",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "99",
+          "signals": [
+            "PA27"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LQFP-80",
+      "chip": "mspm33c3219pn",
+      "package": "PN",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PA3"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PB0"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PB1"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB4"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB5"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PB28"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PB29"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PB30"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PB31"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PB10"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PB11"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PB12"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PB13"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "PA29"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PA15"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PA16"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PC0"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PC1"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "49",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "PA30"
+          ]
+        },
+        {
+          "position": "50",
+          "signals": [
+            "PC2"
+          ]
+        },
+        {
+          "position": "51",
+          "signals": [
+            "PC3"
+          ]
+        },
+        {
+          "position": "52",
+          "signals": [
+            "PC4"
+          ]
+        },
+        {
+          "position": "53",
+          "signals": [
+            "PC5"
+          ]
+        },
+        {
+          "position": "54",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "55",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "56",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "57",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "58",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "59",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "60",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "61",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "62",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "63",
+          "signals": [
+            "PC6"
+          ]
+        },
+        {
+          "position": "64",
+          "signals": [
+            "PC7"
+          ]
+        },
+        {
+          "position": "65",
+          "signals": [
+            "PC8"
+          ]
+        },
+        {
+          "position": "66",
+          "signals": [
+            "PC9"
+          ]
+        },
+        {
+          "position": "67",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "68",
+          "signals": [
+            "PB21"
+          ]
+        },
+        {
+          "position": "69",
+          "signals": [
+            "PB22"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "70",
+          "signals": [
+            "PB23"
+          ]
+        },
+        {
+          "position": "71",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "72",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "73",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "74",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "75",
+          "signals": [
+            "PB25"
+          ]
+        },
+        {
+          "position": "76",
+          "signals": [
+            "PB26"
+          ]
+        },
+        {
+          "position": "77",
+          "signals": [
+            "PB27"
+          ]
+        },
+        {
+          "position": "78",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "79",
+          "signals": [
+            "PA27"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "80",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "VSS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LQFP-80",
+      "chip": "mspm33c3219pna",
+      "package": "PNA",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PA3"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PB0"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PB1"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB4"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB5"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PB28"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PB29"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PB30"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PB31"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PB10"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PB11"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PB12"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PB13"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "PA29"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PA15"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PA16"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PC0"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PC1"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "49",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "PA30"
+          ]
+        },
+        {
+          "position": "50",
+          "signals": [
+            "PC2"
+          ]
+        },
+        {
+          "position": "51",
+          "signals": [
+            "PC3"
+          ]
+        },
+        {
+          "position": "52",
+          "signals": [
+            "PC4"
+          ]
+        },
+        {
+          "position": "53",
+          "signals": [
+            "PC5"
+          ]
+        },
+        {
+          "position": "54",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "55",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "56",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "57",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "58",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "59",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "60",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "61",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "62",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "63",
+          "signals": [
+            "PC6"
+          ]
+        },
+        {
+          "position": "64",
+          "signals": [
+            "PC7"
+          ]
+        },
+        {
+          "position": "65",
+          "signals": [
+            "PC8"
+          ]
+        },
+        {
+          "position": "66",
+          "signals": [
+            "PC9"
+          ]
+        },
+        {
+          "position": "67",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "68",
+          "signals": [
+            "PB21"
+          ]
+        },
+        {
+          "position": "69",
+          "signals": [
+            "PB22"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "70",
+          "signals": [
+            "PB23"
+          ]
+        },
+        {
+          "position": "71",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "72",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "73",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "74",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "75",
+          "signals": [
+            "PB25"
+          ]
+        },
+        {
+          "position": "76",
+          "signals": [
+            "PB26"
+          ]
+        },
+        {
+          "position": "77",
+          "signals": [
+            "PB27"
+          ]
+        },
+        {
+          "position": "78",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "79",
+          "signals": [
+            "PA27"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "80",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "VSS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LQFP-64",
+      "chip": "mspm33c3219pm",
+      "package": "PM",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PB13"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB21"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB22"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PB23"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PB25"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PB26"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PB27"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "PA27"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PA29"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PA30"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PA3"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PB0"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "PB1"
+          ]
+        },
+        {
+          "position": "49",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "50",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "51",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "52",
+          "signals": [
+            "PB4"
+          ]
+        },
+        {
+          "position": "53",
+          "signals": [
+            "PB5"
+          ]
+        },
+        {
+          "position": "54",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "55",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "56",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "57",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "58",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "59",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "60",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "61",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "62",
+          "signals": [
+            "PB10"
+          ]
+        },
+        {
+          "position": "63",
+          "signals": [
+            "PB11"
+          ]
+        },
+        {
+          "position": "64",
+          "signals": [
+            "PB12"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "VDD"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LQFP-64",
+      "chip": "mspm33c3219pte",
+      "package": "PTE",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PB13"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB21"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB22"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PB23"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PB25"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PB26"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PB27"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "PA27"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PA29"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PA30"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PA3"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PB0"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "PB1"
+          ]
+        },
+        {
+          "position": "49",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "50",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "51",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "52",
+          "signals": [
+            "PB4"
+          ]
+        },
+        {
+          "position": "53",
+          "signals": [
+            "PB5"
+          ]
+        },
+        {
+          "position": "54",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "55",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "56",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "57",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "58",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "59",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "60",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "61",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "62",
+          "signals": [
+            "PB10"
+          ]
+        },
+        {
+          "position": "63",
+          "signals": [
+            "PB11"
+          ]
+        },
+        {
+          "position": "64",
+          "signals": [
+            "PB12"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "VDD"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VQFN-48",
+      "chip": "mspm33c3219rgz",
+      "package": "RGZ",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PA15"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PA27"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "PC28"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "PA3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NFBGA-100",
+      "chip": "mspm33c3219zaw",
+      "package": "ZAW",
+      "pins": [
+        {
+          "position": "A1",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "A10",
+          "signals": [
+            "PB31"
+          ]
+        },
+        {
+          "position": "A2",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "A3",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "A4",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "A5",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "A6",
+          "signals": [
+            "PA3"
+          ]
+        },
+        {
+          "position": "A7",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "A8",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "A9",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "B1",
+          "signals": [
+            "PB26"
+          ]
+        },
+        {
+          "position": "B10",
+          "signals": [
+            "PC17"
+          ]
+        },
+        {
+          "position": "B2",
+          "signals": [
+            "PA27"
+          ]
+        },
+        {
+          "position": "B3",
+          "signals": [
+            "PA29"
+          ]
+        },
+        {
+          "position": "B4",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "B5",
+          "signals": [
+            "PC15"
+          ]
+        },
+        {
+          "position": "B6",
+          "signals": [
+            "PC14"
+          ]
+        },
+        {
+          "position": "B7",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "B8",
+          "signals": [
+            "PB5"
+          ]
+        },
+        {
+          "position": "B9",
+          "signals": [
+            "PB29"
+          ]
+        },
+        {
+          "position": "C1",
+          "signals": [
+            "PB25"
+          ]
+        },
+        {
+          "position": "C10",
+          "signals": [
+            "PC18"
+          ]
+        },
+        {
+          "position": "C2",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "C3",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "C4",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "C5",
+          "signals": [
+            "PC12"
+          ]
+        },
+        {
+          "position": "C6",
+          "signals": [
+            "PB0"
+          ]
+        },
+        {
+          "position": "C7",
+          "signals": [
+            "PB1"
+          ]
+        },
+        {
+          "position": "C8",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "C9",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "D1",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "D10",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "D2",
+          "signals": [
+            "PB27"
+          ]
+        },
+        {
+          "position": "D3",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "D4",
+          "signals": [
+            "PA30"
+          ]
+        },
+        {
+          "position": "D5",
+          "signals": [
+            "PC13"
+          ]
+        },
+        {
+          "position": "D6",
+          "signals": [
+            "PC28"
+          ]
+        },
+        {
+          "position": "D7",
+          "signals": [
+            "PB30"
+          ]
+        },
+        {
+          "position": "D8",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "D9",
+          "signals": [
+            "PB4"
+          ]
+        },
+        {
+          "position": "E1",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "E10",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "E2",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "E3",
+          "signals": [
+            "PC27"
+          ]
+        },
+        {
+          "position": "E4",
+          "signals": [
+            "PC25"
+          ]
+        },
+        {
+          "position": "E5",
+          "signals": [
+            "PC11"
+          ]
+        },
+        {
+          "position": "E6",
+          "signals": [
+            "PC16"
+          ]
+        },
+        {
+          "position": "E7",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "E8",
+          "signals": [
+            "PB28"
+          ]
+        },
+        {
+          "position": "E9",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "F1",
+          "signals": [
+            "PC26"
+          ]
+        },
+        {
+          "position": "F10",
+          "signals": [
+            "PB10"
+          ]
+        },
+        {
+          "position": "F2",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "F3",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "F4",
+          "signals": [
+            "PC9"
+          ]
+        },
+        {
+          "position": "F5",
+          "signals": [
+            "PC10"
+          ]
+        },
+        {
+          "position": "F6",
+          "signals": [
+            "PC29"
+          ]
+        },
+        {
+          "position": "F7",
+          "signals": [
+            "PC19"
+          ]
+        },
+        {
+          "position": "F8",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "F9",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "G1",
+          "signals": [
+            "PB23"
+          ]
+        },
+        {
+          "position": "G10",
+          "signals": [
+            "PB12"
+          ]
+        },
+        {
+          "position": "G2",
+          "signals": [
+            "PB21"
+          ]
+        },
+        {
+          "position": "G3",
+          "signals": [
+            "PC7"
+          ]
+        },
+        {
+          "position": "G4",
+          "signals": [
+            "PC8"
+          ]
+        },
+        {
+          "position": "G5",
+          "signals": [
+            "PC5"
+          ]
+        },
+        {
+          "position": "G6",
+          "signals": [
+            "PC4"
+          ]
+        },
+        {
+          "position": "G7",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "G8",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "G9",
+          "signals": [
+            "PB11"
+          ]
+        },
+        {
+          "position": "H1",
+          "signals": [
+            "PB22"
+          ]
+        },
+        {
+          "position": "H10",
+          "signals": [
+            "PB13"
+          ]
+        },
+        {
+          "position": "H2",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "H3",
+          "signals": [
+            "PC6"
+          ]
+        },
+        {
+          "position": "H4",
+          "signals": [
+            "PC3"
+          ]
+        },
+        {
+          "position": "H5",
+          "signals": [
+            "PC2"
+          ]
+        },
+        {
+          "position": "H6",
+          "signals": [
+            "PC21"
+          ]
+        },
+        {
+          "position": "H7",
+          "signals": [
+            "PA16"
+          ]
+        },
+        {
+          "position": "H8",
+          "signals": [
+            "PC1"
+          ]
+        },
+        {
+          "position": "H9",
+          "signals": [
+            "PC20"
+          ]
+        },
+        {
+          "position": "J1",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "J10",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "J2",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "J3",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "J4",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "J5",
+          "signals": [
+            "PC24"
+          ]
+        },
+        {
+          "position": "J6",
+          "signals": [
+            "PC23"
+          ]
+        },
+        {
+          "position": "J7",
+          "signals": [
+            "PC0"
+          ]
+        },
+        {
+          "position": "J8",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "J9",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "K1",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "K10",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "K2",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "K3",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "K4",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "K5",
+          "signals": [
+            "PC22"
+          ]
+        },
+        {
+          "position": "K6",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "K7",
+          "signals": [
+            "PA15"
+          ]
+        },
+        {
+          "position": "K8",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "K9",
+          "signals": [
+            "VSS"
+          ]
+        }
+      ]
+    }
+  ],
+  "iomux": {
+    "PA0": 1,
+    "PA1": 2,
+    "PA10": 21,
+    "PA11": 22,
+    "PA12": 34,
+    "PA13": 35,
+    "PA14": 36,
+    "PA15": 37,
+    "PA16": 38,
+    "PA17": 39,
+    "PA18": 40,
+    "PA19": 41,
+    "PA2": 7,
+    "PA20": 42,
+    "PA21": 46,
+    "PA22": 47,
+    "PA23": 53,
+    "PA24": 54,
+    "PA25": 55,
+    "PA26": 59,
+    "PA27": 60,
+    "PA28": 3,
+    "PA29": 4,
+    "PA3": 8,
+    "PA30": 5,
+    "PA4": 9,
+    "PA5": 10,
+    "PA6": 11,
+    "PA7": 14,
+    "PA8": 19,
+    "PA9": 20,
+    "PB0": 12,
+    "PB1": 13,
+    "PB10": 27,
+    "PB11": 28,
+    "PB12": 29,
+    "PB13": 30,
+    "PB14": 31,
+    "PB15": 32,
+    "PB16": 33,
+    "PB17": 43,
+    "PB18": 44,
+    "PB19": 45,
+    "PB2": 15,
+    "PB20": 48,
+    "PB21": 49,
+    "PB22": 50,
+    "PB23": 51,
+    "PB24": 52,
+    "PB25": 56,
+    "PB26": 57,
+    "PB27": 58,
+    "PB28": 65,
+    "PB29": 66,
+    "PB3": 16,
+    "PB30": 67,
+    "PB31": 68,
+    "PB4": 17,
+    "PB5": 18,
+    "PB6": 23,
+    "PB7": 24,
+    "PB8": 25,
+    "PB9": 26,
+    "PC0": 74,
+    "PC1": 75,
+    "PC10": 88,
+    "PC11": 89,
+    "PC12": 61,
+    "PC13": 62,
+    "PC14": 63,
+    "PC15": 64,
+    "PC16": 69,
+    "PC17": 70,
+    "PC18": 71,
+    "PC19": 72,
+    "PC2": 76,
+    "PC20": 73,
+    "PC21": 80,
+    "PC22": 81,
+    "PC23": 82,
+    "PC24": 83,
+    "PC25": 90,
+    "PC26": 91,
+    "PC27": 92,
+    "PC28": 93,
+    "PC29": 94,
+    "PC3": 77,
+    "PC4": 78,
+    "PC5": 79,
+    "PC6": 84,
+    "PC7": 85,
+    "PC8": 86,
+    "PC9": 87
+  },
+  "peripherals": {
+    "ADC0": {
+      "name": "ADC0",
+      "type": "Adc",
+      "address": 1073741824,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA27",
+          "signal": "0",
+          "pf": 0
+        },
+        {
+          "pin": "PA26",
+          "signal": "1",
+          "pf": 0
+        },
+        {
+          "pin": "PA18",
+          "signal": "10",
+          "pf": 0
+        },
+        {
+          "pin": "PA14",
+          "signal": "12",
+          "pf": 0
+        },
+        {
+          "pin": "PC4",
+          "signal": "13",
+          "pf": 0
+        },
+        {
+          "pin": "PC5",
+          "signal": "14",
+          "pf": 0
+        },
+        {
+          "pin": "PA19",
+          "signal": "15",
+          "pf": 0
+        },
+        {
+          "pin": "PA20",
+          "signal": "16",
+          "pf": 0
+        },
+        {
+          "pin": "PC6",
+          "signal": "17",
+          "pf": 0
+        },
+        {
+          "pin": "PC7",
+          "signal": "18",
+          "pf": 0
+        },
+        {
+          "pin": "PC8",
+          "signal": "19",
+          "pf": 0
+        },
+        {
+          "pin": "PA25",
+          "signal": "2",
+          "pf": 0
+        },
+        {
+          "pin": "PC9",
+          "signal": "20",
+          "pf": 0
+        },
+        {
+          "pin": "PC3",
+          "signal": "21",
+          "pf": 0
+        },
+        {
+          "pin": "PA24",
+          "signal": "3",
+          "pf": 0
+        },
+        {
+          "pin": "PB25",
+          "signal": "4",
+          "pf": 0
+        },
+        {
+          "pin": "PB24",
+          "signal": "5",
+          "pf": 0
+        },
+        {
+          "pin": "PB20",
+          "signal": "6",
+          "pf": 0
+        },
+        {
+          "pin": "PA22",
+          "signal": "7",
+          "pf": 0
+        },
+        {
+          "pin": "PA12",
+          "signal": "8",
+          "pf": 0
+        },
+        {
+          "pin": "PA13",
+          "signal": "9",
+          "pf": 0
+        }
+      ]
+    },
+    "ADC1": {
+      "name": "ADC1",
+      "type": "Adc",
+      "address": 1073750016,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA15",
+          "signal": "0",
+          "pf": 0
+        },
+        {
+          "pin": "PA16",
+          "signal": "1",
+          "pf": 0
+        },
+        {
+          "pin": "PB22",
+          "signal": "10",
+          "pf": 0
+        },
+        {
+          "pin": "PB23",
+          "signal": "11",
+          "pf": 0
+        },
+        {
+          "pin": "PC10",
+          "signal": "12",
+          "pf": 0
+        },
+        {
+          "pin": "PB26",
+          "signal": "13",
+          "pf": 0
+        },
+        {
+          "pin": "PB27",
+          "signal": "14",
+          "pf": 0
+        },
+        {
+          "pin": "PA17",
+          "signal": "2",
+          "pf": 0
+        },
+        {
+          "pin": "PA18",
+          "signal": "3",
+          "pf": 0
+        },
+        {
+          "pin": "PB17",
+          "signal": "4",
+          "pf": 0
+        },
+        {
+          "pin": "PB18",
+          "signal": "5",
+          "pf": 0
+        },
+        {
+          "pin": "PB19",
+          "signal": "6",
+          "pf": 0
+        },
+        {
+          "pin": "PA21",
+          "signal": "7",
+          "pf": 0
+        },
+        {
+          "pin": "PB21",
+          "signal": "8",
+          "pf": 0
+        },
+        {
+          "pin": "PA22",
+          "signal": "9",
+          "pf": 0
+        }
+      ]
+    },
+    "AESADV": {
+      "name": "AESADV",
+      "type": "AesAdv",
+      "version": "v1",
+      "address": 1075511296,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "CANFD0": {
+      "name": "CANFD0",
+      "type": "Canfd",
+      "version": "v1",
+      "address": 1074855936,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA13",
+          "signal": "CANRX",
+          "pf": 2
+        },
+        {
+          "pin": "PA27",
+          "signal": "CANRX",
+          "pf": 4
+        },
+        {
+          "pin": "PA12",
+          "signal": "CANTX",
+          "pf": 2
+        },
+        {
+          "pin": "PA26",
+          "signal": "CANTX",
+          "pf": 4
+        }
+      ]
+    },
+    "CANFD1": {
+      "name": "CANFD1",
+      "type": "Canfd",
+      "version": "v1",
+      "address": 1074888704,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PC22",
+          "signal": "CANRX",
+          "pf": 2
+        },
+        {
+          "pin": "PC27",
+          "signal": "CANRX",
+          "pf": 2
+        },
+        {
+          "pin": "PB22",
+          "signal": "CANRX",
+          "pf": 3
+        },
+        {
+          "pin": "PB6",
+          "signal": "CANRX",
+          "pf": 9
+        },
+        {
+          "pin": "PC21",
+          "signal": "CANTX",
+          "pf": 2
+        },
+        {
+          "pin": "PC26",
+          "signal": "CANTX",
+          "pf": 2
+        },
+        {
+          "pin": "PB21",
+          "signal": "CANTX",
+          "pf": 3
+        },
+        {
+          "pin": "PB7",
+          "signal": "CANTX",
+          "pf": 9
+        }
+      ]
+    },
+    "COMP0": {
+      "name": "COMP0",
+      "type": "Comp",
+      "address": 1074659328,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PA24",
+          "signal": "DAC_OUT",
+          "pf": 0
+        },
+        {
+          "pin": "PA26",
+          "signal": "IN0+",
+          "pf": 0
+        },
+        {
+          "pin": "PA27",
+          "signal": "IN0-",
+          "pf": 0
+        },
+        {
+          "pin": "PA18",
+          "signal": "IN1+",
+          "pf": 0
+        },
+        {
+          "pin": "PA17",
+          "signal": "IN1-",
+          "pf": 0
+        },
+        {
+          "pin": "PA14",
+          "signal": "IN2+",
+          "pf": 0
+        },
+        {
+          "pin": "PA13",
+          "signal": "IN2-",
+          "pf": 0
+        },
+        {
+          "pin": "PA15",
+          "signal": "IN3+",
+          "pf": 0
+        },
+        {
+          "pin": "PA7",
+          "signal": "OUT",
+          "pf": 4
+        },
+        {
+          "pin": "PA11",
+          "signal": "OUT",
+          "pf": 8
+        },
+        {
+          "pin": "PA18",
+          "signal": "va_msp_comp_inp_chan0",
+          "pf": 0
+        },
+        {
+          "pin": "PA26",
+          "signal": "va_msp_comp_inp_chan1",
+          "pf": 0
+        },
+        {
+          "pin": "PA27",
+          "signal": "va_msp_comp_inp_chan2",
+          "pf": 0
+        },
+        {
+          "pin": "PA13",
+          "signal": "va_msp_comp_inp_chan3",
+          "pf": 0
+        }
+      ]
+    },
+    "COMP1": {
+      "name": "COMP1",
+      "type": "Comp",
+      "address": 1074667520,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PA25",
+          "signal": "DAC_OUT",
+          "pf": 0
+        },
+        {
+          "pin": "PB26",
+          "signal": "IN0+",
+          "pf": 0
+        },
+        {
+          "pin": "PB27",
+          "signal": "IN0-",
+          "pf": 0
+        },
+        {
+          "pin": "PB24",
+          "signal": "IN1+",
+          "pf": 0
+        },
+        {
+          "pin": "PA23",
+          "signal": "IN1-",
+          "pf": 0
+        },
+        {
+          "pin": "PB18",
+          "signal": "IN2+",
+          "pf": 0
+        },
+        {
+          "pin": "PB17",
+          "signal": "IN2-",
+          "pf": 0
+        },
+        {
+          "pin": "PA15",
+          "signal": "IN3+",
+          "pf": 0
+        },
+        {
+          "pin": "PB8",
+          "signal": "OUT",
+          "pf": 3
+        },
+        {
+          "pin": "PA3",
+          "signal": "OUT",
+          "pf": 6
+        },
+        {
+          "pin": "PA26",
+          "signal": "va_msp_comp_inp_chan1",
+          "pf": 0
+        },
+        {
+          "pin": "PA27",
+          "signal": "va_msp_comp_inp_chan2",
+          "pf": 0
+        },
+        {
+          "pin": "PA13",
+          "signal": "va_msp_comp_inp_chan3",
+          "pf": 0
+        }
+      ]
+    },
+    "CRCP0": {
+      "name": "CRCP0",
+      "type": "Crc",
+      "address": 1075519488,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "DEBUGSS": {
+      "name": "DEBUGSS",
+      "type": "Debugss",
+      "address": 1074556928,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PA20",
+          "signal": "SWCLK",
+          "pf": 2
+        },
+        {
+          "pin": "PA19",
+          "signal": "SWDIO",
+          "pf": 2
+        }
+      ]
+    },
+    "DFTSS": {
+      "name": "DFTSS",
+      "type": "Dftss",
+      "address": 1073954816,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA22",
+          "signal": "TDI",
+          "pf": 9
+        },
+        {
+          "pin": "PA9",
+          "signal": "TDO",
+          "pf": 10
+        }
+      ]
+    },
+    "DMA0": {
+      "name": "DMA0",
+      "type": "Dma",
+      "version": "v2",
+      "address": 1073872896,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "DMA1": {
+      "name": "DMA1",
+      "type": "Dma",
+      "version": "v2",
+      "address": 1073881088,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "EAM": {
+      "name": "EAM",
+      "type": "Eam",
+      "address": 1073922048,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "EVENT": {
+      "name": "EVENT",
+      "type": "Event",
+      "address": 1074565120,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "FACTORYREGION": {
+      "name": "FACTORYREGION",
+      "type": "FactoryRegion",
+      "address": 2148601856,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "FLASHCTL": {
+      "name": "FLASHCTL",
+      "type": "FlashCtl",
+      "version": "v1",
+      "address": 1074012160,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "FRI": {
+      "name": "FRI",
+      "type": "Fri",
+      "version": "v1",
+      "address": 1073905664,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "GPAMP": {
+      "name": "GPAMP",
+      "type": "GpAmp",
+      "power_domain": "Pd0",
+      "pins": []
+    },
+    "GPIOA": {
+      "name": "GPIOA",
+      "type": "Gpio",
+      "version": "v1",
+      "address": 1074724864,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PA0",
+          "signal": "PA0",
+          "pf": 1
+        },
+        {
+          "pin": "PA1",
+          "signal": "PA1",
+          "pf": 1
+        },
+        {
+          "pin": "PA10",
+          "signal": "PA10",
+          "pf": 1
+        },
+        {
+          "pin": "PA11",
+          "signal": "PA11",
+          "pf": 1
+        },
+        {
+          "pin": "PA12",
+          "signal": "PA12",
+          "pf": 1
+        },
+        {
+          "pin": "PA13",
+          "signal": "PA13",
+          "pf": 1
+        },
+        {
+          "pin": "PA14",
+          "signal": "PA14",
+          "pf": 1
+        },
+        {
+          "pin": "PA15",
+          "signal": "PA15",
+          "pf": 1
+        },
+        {
+          "pin": "PA16",
+          "signal": "PA16",
+          "pf": 1
+        },
+        {
+          "pin": "PA17",
+          "signal": "PA17",
+          "pf": 1
+        },
+        {
+          "pin": "PA18",
+          "signal": "PA18",
+          "pf": 1
+        },
+        {
+          "pin": "PA19",
+          "signal": "PA19",
+          "pf": 1
+        },
+        {
+          "pin": "PA2",
+          "signal": "PA2",
+          "pf": 1
+        },
+        {
+          "pin": "PA20",
+          "signal": "PA20",
+          "pf": 1
+        },
+        {
+          "pin": "PA21",
+          "signal": "PA21",
+          "pf": 1
+        },
+        {
+          "pin": "PA22",
+          "signal": "PA22",
+          "pf": 1
+        },
+        {
+          "pin": "PA23",
+          "signal": "PA23",
+          "pf": 1
+        },
+        {
+          "pin": "PA24",
+          "signal": "PA24",
+          "pf": 1
+        },
+        {
+          "pin": "PA25",
+          "signal": "PA25",
+          "pf": 1
+        },
+        {
+          "pin": "PA26",
+          "signal": "PA26",
+          "pf": 1
+        },
+        {
+          "pin": "PA27",
+          "signal": "PA27",
+          "pf": 1
+        },
+        {
+          "pin": "PA28",
+          "signal": "PA28",
+          "pf": 1
+        },
+        {
+          "pin": "PA29",
+          "signal": "PA29",
+          "pf": 1
+        },
+        {
+          "pin": "PA3",
+          "signal": "PA3",
+          "pf": 1
+        },
+        {
+          "pin": "PA30",
+          "signal": "PA30",
+          "pf": 1
+        },
+        {
+          "pin": "PA4",
+          "signal": "PA4",
+          "pf": 1
+        },
+        {
+          "pin": "PA5",
+          "signal": "PA5",
+          "pf": 1
+        },
+        {
+          "pin": "PA6",
+          "signal": "PA6",
+          "pf": 1
+        },
+        {
+          "pin": "PA7",
+          "signal": "PA7",
+          "pf": 1
+        },
+        {
+          "pin": "PA8",
+          "signal": "PA8",
+          "pf": 1
+        },
+        {
+          "pin": "PA9",
+          "signal": "PA9",
+          "pf": 1
+        }
+      ]
+    },
+    "GPIOB": {
+      "name": "GPIOB",
+      "type": "Gpio",
+      "version": "v1",
+      "address": 1074733056,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PB0",
+          "signal": "PB0",
+          "pf": 1
+        },
+        {
+          "pin": "PB1",
+          "signal": "PB1",
+          "pf": 1
+        },
+        {
+          "pin": "PB10",
+          "signal": "PB10",
+          "pf": 1
+        },
+        {
+          "pin": "PB11",
+          "signal": "PB11",
+          "pf": 1
+        },
+        {
+          "pin": "PB12",
+          "signal": "PB12",
+          "pf": 1
+        },
+        {
+          "pin": "PB13",
+          "signal": "PB13",
+          "pf": 1
+        },
+        {
+          "pin": "PB14",
+          "signal": "PB14",
+          "pf": 1
+        },
+        {
+          "pin": "PB15",
+          "signal": "PB15",
+          "pf": 1
+        },
+        {
+          "pin": "PB16",
+          "signal": "PB16",
+          "pf": 1
+        },
+        {
+          "pin": "PB17",
+          "signal": "PB17",
+          "pf": 1
+        },
+        {
+          "pin": "PB18",
+          "signal": "PB18",
+          "pf": 1
+        },
+        {
+          "pin": "PB19",
+          "signal": "PB19",
+          "pf": 1
+        },
+        {
+          "pin": "PB2",
+          "signal": "PB2",
+          "pf": 1
+        },
+        {
+          "pin": "PB20",
+          "signal": "PB20",
+          "pf": 1
+        },
+        {
+          "pin": "PB21",
+          "signal": "PB21",
+          "pf": 1
+        },
+        {
+          "pin": "PB22",
+          "signal": "PB22",
+          "pf": 1
+        },
+        {
+          "pin": "PB23",
+          "signal": "PB23",
+          "pf": 1
+        },
+        {
+          "pin": "PB24",
+          "signal": "PB24",
+          "pf": 1
+        },
+        {
+          "pin": "PB25",
+          "signal": "PB25",
+          "pf": 1
+        },
+        {
+          "pin": "PB26",
+          "signal": "PB26",
+          "pf": 1
+        },
+        {
+          "pin": "PB27",
+          "signal": "PB27",
+          "pf": 1
+        },
+        {
+          "pin": "PB28",
+          "signal": "PB28",
+          "pf": 1
+        },
+        {
+          "pin": "PB29",
+          "signal": "PB29",
+          "pf": 1
+        },
+        {
+          "pin": "PB3",
+          "signal": "PB3",
+          "pf": 1
+        },
+        {
+          "pin": "PB30",
+          "signal": "PB30",
+          "pf": 1
+        },
+        {
+          "pin": "PB31",
+          "signal": "PB31",
+          "pf": 1
+        },
+        {
+          "pin": "PB4",
+          "signal": "PB4",
+          "pf": 1
+        },
+        {
+          "pin": "PB5",
+          "signal": "PB5",
+          "pf": 1
+        },
+        {
+          "pin": "PB6",
+          "signal": "PB6",
+          "pf": 1
+        },
+        {
+          "pin": "PB7",
+          "signal": "PB7",
+          "pf": 1
+        },
+        {
+          "pin": "PB8",
+          "signal": "PB8",
+          "pf": 1
+        },
+        {
+          "pin": "PB9",
+          "signal": "PB9",
+          "pf": 1
+        }
+      ]
+    },
+    "GPIOC": {
+      "name": "GPIOC",
+      "type": "Gpio",
+      "version": "v1",
+      "address": 1074741248,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PC0",
+          "signal": "PC0",
+          "pf": 1
+        },
+        {
+          "pin": "PC1",
+          "signal": "PC1",
+          "pf": 1
+        },
+        {
+          "pin": "PC10",
+          "signal": "PC10",
+          "pf": 1
+        },
+        {
+          "pin": "PC11",
+          "signal": "PC11",
+          "pf": 1
+        },
+        {
+          "pin": "PC12",
+          "signal": "PC12",
+          "pf": 1
+        },
+        {
+          "pin": "PC13",
+          "signal": "PC13",
+          "pf": 1
+        },
+        {
+          "pin": "PC14",
+          "signal": "PC14",
+          "pf": 1
+        },
+        {
+          "pin": "PC15",
+          "signal": "PC15",
+          "pf": 1
+        },
+        {
+          "pin": "PC16",
+          "signal": "PC16",
+          "pf": 1
+        },
+        {
+          "pin": "PC17",
+          "signal": "PC17",
+          "pf": 1
+        },
+        {
+          "pin": "PC18",
+          "signal": "PC18",
+          "pf": 1
+        },
+        {
+          "pin": "PC19",
+          "signal": "PC19",
+          "pf": 1
+        },
+        {
+          "pin": "PC2",
+          "signal": "PC2",
+          "pf": 1
+        },
+        {
+          "pin": "PC20",
+          "signal": "PC20",
+          "pf": 1
+        },
+        {
+          "pin": "PC21",
+          "signal": "PC21",
+          "pf": 1
+        },
+        {
+          "pin": "PC22",
+          "signal": "PC22",
+          "pf": 1
+        },
+        {
+          "pin": "PC23",
+          "signal": "PC23",
+          "pf": 1
+        },
+        {
+          "pin": "PC24",
+          "signal": "PC24",
+          "pf": 1
+        },
+        {
+          "pin": "PC25",
+          "signal": "PC25",
+          "pf": 1
+        },
+        {
+          "pin": "PC26",
+          "signal": "PC26",
+          "pf": 1
+        },
+        {
+          "pin": "PC27",
+          "signal": "PC27",
+          "pf": 1
+        },
+        {
+          "pin": "PC28",
+          "signal": "PC28",
+          "pf": 1
+        },
+        {
+          "pin": "PC29",
+          "signal": "PC29",
+          "pf": 1
+        },
+        {
+          "pin": "PC3",
+          "signal": "PC3",
+          "pf": 1
+        },
+        {
+          "pin": "PC4",
+          "signal": "PC4",
+          "pf": 1
+        },
+        {
+          "pin": "PC5",
+          "signal": "PC5",
+          "pf": 1
+        },
+        {
+          "pin": "PC6",
+          "signal": "PC6",
+          "pf": 1
+        },
+        {
+          "pin": "PC7",
+          "signal": "PC7",
+          "pf": 1
+        },
+        {
+          "pin": "PC8",
+          "signal": "PC8",
+          "pf": 1
+        },
+        {
+          "pin": "PC9",
+          "signal": "PC9",
+          "pf": 1
+        }
+      ]
+    },
+    "GSC": {
+      "name": "GSC",
+      "type": "Gsc",
+      "address": 1342464000,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "I2S0": {
+      "name": "I2S0",
+      "type": "I2s",
+      "address": 1075445760,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA25",
+          "signal": "AD0",
+          "pf": 3
+        },
+        {
+          "pin": "PA21",
+          "signal": "AD0",
+          "pf": 4
+        },
+        {
+          "pin": "PA13",
+          "signal": "AD0",
+          "pf": 5
+        },
+        {
+          "pin": "PB12",
+          "signal": "AD0",
+          "pf": 8
+        },
+        {
+          "pin": "PA24",
+          "signal": "AD1",
+          "pf": 3
+        },
+        {
+          "pin": "PA14",
+          "signal": "AD1",
+          "pf": 5
+        },
+        {
+          "pin": "PB13",
+          "signal": "AD1",
+          "pf": 8
+        },
+        {
+          "pin": "PB25",
+          "signal": "BCLK",
+          "pf": 3
+        },
+        {
+          "pin": "PA22",
+          "signal": "BCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PA12",
+          "signal": "BCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PB11",
+          "signal": "BCLK",
+          "pf": 8
+        },
+        {
+          "pin": "PB26",
+          "signal": "MCLK",
+          "pf": 3
+        },
+        {
+          "pin": "PB15",
+          "signal": "MCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PB14",
+          "signal": "MCLK",
+          "pf": 8
+        },
+        {
+          "pin": "PA9",
+          "signal": "MCLK",
+          "pf": 9
+        },
+        {
+          "pin": "PA18",
+          "signal": "WCLK",
+          "pf": 3
+        },
+        {
+          "pin": "PA23",
+          "signal": "WCLK",
+          "pf": 3
+        },
+        {
+          "pin": "PB16",
+          "signal": "WCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PA7",
+          "signal": "WCLK",
+          "pf": 6
+        },
+        {
+          "pin": "PA15",
+          "signal": "WCLK",
+          "pf": 8
+        },
+        {
+          "pin": "PA8",
+          "signal": "WCLK",
+          "pf": 8
+        },
+        {
+          "pin": "PB10",
+          "signal": "WCLK",
+          "pf": 8
+        }
+      ]
+    },
+    "I2S1": {
+      "name": "I2S1",
+      "type": "I2s",
+      "address": 1075453952,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PB6",
+          "signal": "AD0",
+          "pf": 4
+        },
+        {
+          "pin": "PB20",
+          "signal": "AD0",
+          "pf": 5
+        },
+        {
+          "pin": "PB21",
+          "signal": "AD1",
+          "pf": 5
+        },
+        {
+          "pin": "PB7",
+          "signal": "AD1",
+          "pf": 5
+        },
+        {
+          "pin": "PB9",
+          "signal": "BCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PB23",
+          "signal": "BCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PB10",
+          "signal": "MCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PB24",
+          "signal": "MCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PB22",
+          "signal": "WCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PB8",
+          "signal": "WCLK",
+          "pf": 5
+        }
+      ]
+    },
+    "IOMUX": {
+      "name": "IOMUX",
+      "type": "Iomux",
+      "version": "v1",
+      "address": 1074577408,
+      "power_domain": "Pd0",
+      "pins": []
+    },
+    "KEYSTORECTL": {
+      "name": "KEYSTORECTL",
+      "type": "KeystoreCtl",
+      "version": "v1",
+      "address": 1075535872,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "LFSS": {
+      "name": "LFSS",
+      "type": "Lfss",
+      "address": 1074626560,
+      "power_domain": "Backup",
+      "pins": [
+        {
+          "pin": "PA27",
+          "signal": "RTC_OUT",
+          "pf": 3
+        },
+        {
+          "pin": "PA9",
+          "signal": "RTC_OUT",
+          "pf": 3
+        }
+      ]
+    },
+    "MEMCFG": {
+      "name": "MEMCFG",
+      "type": "Memcfg",
+      "version": "v1",
+      "address": 1073913856,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "PKA": {
+      "name": "PKA",
+      "type": "Pka",
+      "version": "v1",
+      "address": 1075576832,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "QSPI": {
+      "name": "QSPI",
+      "type": "Qspi",
+      "address": 1073946624,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PB14",
+          "signal": "CS0",
+          "pf": 6
+        },
+        {
+          "pin": "PC0",
+          "signal": "CS0",
+          "pf": 7
+        },
+        {
+          "pin": "PA18",
+          "signal": "CS1_POCI1",
+          "pf": 7
+        },
+        {
+          "pin": "PB13",
+          "signal": "CS2_POCI2",
+          "pf": 6
+        },
+        {
+          "pin": "PA16",
+          "signal": "CS3_CD_POCI3",
+          "pf": 7
+        },
+        {
+          "pin": "PA13",
+          "signal": "IO2",
+          "pf": 6
+        },
+        {
+          "pin": "PB15",
+          "signal": "IO3",
+          "pf": 6
+        },
+        {
+          "pin": "PA12",
+          "signal": "PICO",
+          "pf": 6
+        },
+        {
+          "pin": "PA14",
+          "signal": "POCI",
+          "pf": 6
+        },
+        {
+          "pin": "PB16",
+          "signal": "SCLK",
+          "pf": 6
+        }
+      ]
+    },
+    "SHAW": {
+      "name": "SHAW",
+      "type": "Shaw",
+      "version": "v1",
+      "address": 1075527680,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "SPG0": {
+      "name": "SPG0",
+      "type": "Spgss",
+      "address": 1079635968,
+      "power_domain": "Pd0",
+      "pins": []
+    },
+    "SPG1": {
+      "name": "SPG1",
+      "type": "Spgss",
+      "address": 1080684544,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "SPG2": {
+      "name": "SPG2",
+      "type": "Spgss",
+      "address": 1081733120,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "SYSCTL": {
+      "name": "SYSCTL",
+      "type": "Sysctl",
+      "version": "m33c321x",
+      "address": 1074458624,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA14",
+          "signal": "CLK_OUT",
+          "pf": 2
+        },
+        {
+          "pin": "PA7",
+          "signal": "CLK_OUT",
+          "pf": 3
+        },
+        {
+          "pin": "PB11",
+          "signal": "CLK_OUT",
+          "pf": 3
+        },
+        {
+          "pin": "PA22",
+          "signal": "CLK_OUT",
+          "pf": 5
+        },
+        {
+          "pin": "PA9",
+          "signal": "CLK_OUT",
+          "pf": 8
+        },
+        {
+          "pin": "FACTORYB",
+          "signal": "FACTORYB",
+          "pf": 0
+        },
+        {
+          "pin": "PA16",
+          "signal": "FCC_IN",
+          "pf": 3
+        },
+        {
+          "pin": "PA12",
+          "signal": "FCC_IN",
+          "pf": 4
+        },
+        {
+          "pin": "FLTP1",
+          "signal": "FLTP1",
+          "pf": 0
+        },
+        {
+          "pin": "PA6",
+          "signal": "HFCLKIN",
+          "pf": 3
+        },
+        {
+          "pin": "PA5",
+          "signal": "HFXIN",
+          "pf": 0
+        },
+        {
+          "pin": "PA6",
+          "signal": "HFXOUT",
+          "pf": 0
+        },
+        {
+          "pin": "PA4",
+          "signal": "LFCLKIN",
+          "pf": 2
+        },
+        {
+          "pin": "PA3",
+          "signal": "LFXIN",
+          "pf": 0
+        },
+        {
+          "pin": "PA4",
+          "signal": "LFXOUT",
+          "pf": 0
+        },
+        {
+          "pin": "NRST",
+          "signal": "NRST",
+          "pf": 0
+        }
+      ]
+    },
+    "TIMA0_0": {
+      "name": "TIMA0_0",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1073807360,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA8",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB28",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PC2",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PA21",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PC6",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PB14",
+          "signal": "CCP0",
+          "pf": 4
+        },
+        {
+          "pin": "PA9",
+          "signal": "CCP0_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PB29",
+          "signal": "CCP0_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PA22",
+          "signal": "CCP0_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PB9",
+          "signal": "CCP0_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PC3",
+          "signal": "CCP0_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PC7",
+          "signal": "CCP0_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PB30",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PC4",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PC8",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PA2",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PA3",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PB20",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PA1",
+          "signal": "CCP1",
+          "pf": 8
+        },
+        {
+          "pin": "PA25",
+          "signal": "CCP1_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PC5",
+          "signal": "CCP1_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PC9",
+          "signal": "CCP1_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PA4",
+          "signal": "CCP1_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PB13",
+          "signal": "CCP1_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PB31",
+          "signal": "CCP1_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PB17",
+          "signal": "CCP2",
+          "pf": 2
+        },
+        {
+          "pin": "PB4",
+          "signal": "CCP2",
+          "pf": 2
+        },
+        {
+          "pin": "PA10",
+          "signal": "CCP2",
+          "pf": 3
+        },
+        {
+          "pin": "PA15",
+          "signal": "CCP2",
+          "pf": 3
+        },
+        {
+          "pin": "PC0",
+          "signal": "CCP2",
+          "pf": 3
+        },
+        {
+          "pin": "PA7",
+          "signal": "CCP2",
+          "pf": 5
+        },
+        {
+          "pin": "PA16",
+          "signal": "CCP2_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PB18",
+          "signal": "CCP2_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PB5",
+          "signal": "CCP2_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PA11",
+          "signal": "CCP2_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PC1",
+          "signal": "CCP2_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PA6",
+          "signal": "CCP2_CMPL",
+          "pf": 4
+        },
+        {
+          "pin": "PA23",
+          "signal": "CCP3",
+          "pf": 2
+        },
+        {
+          "pin": "PA17",
+          "signal": "CCP3",
+          "pf": 3
+        },
+        {
+          "pin": "PB2",
+          "signal": "CCP3",
+          "pf": 3
+        },
+        {
+          "pin": "PA14",
+          "signal": "CCP3",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "CCP3_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PA24",
+          "signal": "CCP3_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PB3",
+          "signal": "CCP3_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PA28",
+          "signal": "FAULT0",
+          "pf": 2
+        },
+        {
+          "pin": "PA26",
+          "signal": "FAULT0",
+          "pf": 3
+        },
+        {
+          "pin": "PA0",
+          "signal": "FAULT1",
+          "pf": 2
+        },
+        {
+          "pin": "PB12",
+          "signal": "FAULT1",
+          "pf": 2
+        },
+        {
+          "pin": "PB25",
+          "signal": "FAULT2",
+          "pf": 2
+        },
+        {
+          "pin": "PA30",
+          "signal": "FAULT2",
+          "pf": 3
+        },
+        {
+          "pin": "PA27",
+          "signal": "FAULT2",
+          "pf": 6
+        }
+      ]
+    },
+    "TIMA0_1": {
+      "name": "TIMA0_1",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1073815552,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PC12",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PA8",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PB6",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PA11",
+          "signal": "CCP0_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PC15",
+          "signal": "CCP0_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PB7",
+          "signal": "CCP0_CMPL",
+          "pf": 4
+        },
+        {
+          "pin": "PC17",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB10",
+          "signal": "CCP1",
+          "pf": 6
+        },
+        {
+          "pin": "PA12",
+          "signal": "CCP1",
+          "pf": 8
+        },
+        {
+          "pin": "PC29",
+          "signal": "CCP1_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PA14",
+          "signal": "CCP1_CMPL",
+          "pf": 3
+        },
+        {
+          "pin": "PB11",
+          "signal": "CCP1_CMPL",
+          "pf": 6
+        },
+        {
+          "pin": "PC23",
+          "signal": "CCP2",
+          "pf": 2
+        },
+        {
+          "pin": "PB19",
+          "signal": "CCP2",
+          "pf": 3
+        },
+        {
+          "pin": "PB0",
+          "signal": "CCP2",
+          "pf": 5
+        },
+        {
+          "pin": "PC24",
+          "signal": "CCP2_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PB20",
+          "signal": "CCP2_CMPL",
+          "pf": 4
+        },
+        {
+          "pin": "PB1",
+          "signal": "CCP2_CMPL",
+          "pf": 5
+        },
+        {
+          "pin": "PC18",
+          "signal": "CCP3",
+          "pf": 2
+        },
+        {
+          "pin": "PB15",
+          "signal": "CCP3",
+          "pf": 4
+        },
+        {
+          "pin": "PB21",
+          "signal": "CCP3",
+          "pf": 4
+        },
+        {
+          "pin": "PC19",
+          "signal": "CCP3_CMPL",
+          "pf": 2
+        },
+        {
+          "pin": "PB16",
+          "signal": "CCP3_CMPL",
+          "pf": 4
+        },
+        {
+          "pin": "PB22",
+          "signal": "CCP3_CMPL",
+          "pf": 4
+        },
+        {
+          "pin": "PA1",
+          "signal": "FAULT0",
+          "pf": 2
+        },
+        {
+          "pin": "PC2",
+          "signal": "FAULT0",
+          "pf": 3
+        },
+        {
+          "pin": "PA29",
+          "signal": "FAULT1",
+          "pf": 3
+        },
+        {
+          "pin": "PA13",
+          "signal": "FAULT1",
+          "pf": 4
+        },
+        {
+          "pin": "PB8",
+          "signal": "FAULT1",
+          "pf": 4
+        },
+        {
+          "pin": "PC20",
+          "signal": "FAULT2",
+          "pf": 2
+        },
+        {
+          "pin": "PB24",
+          "signal": "FAULT2",
+          "pf": 3
+        }
+      ]
+    },
+    "TIMG12_0": {
+      "name": "TIMG12_0",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1075347456,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA10",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB13",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB20",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB24",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB14",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PA24",
+          "signal": "CCP1",
+          "pf": 8
+        }
+      ]
+    },
+    "TIMG4_0": {
+      "name": "TIMG4_0",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1074528256,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PA12",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PA5",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PB10",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PA23",
+          "signal": "CCP0",
+          "pf": 9
+        },
+        {
+          "pin": "PA13",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PB11",
+          "signal": "CCP1",
+          "pf": 4
+        },
+        {
+          "pin": "PA6",
+          "signal": "CCP1",
+          "pf": 6
+        },
+        {
+          "pin": "PA24",
+          "signal": "CCP1",
+          "pf": 9
+        }
+      ]
+    },
+    "TIMG4_1": {
+      "name": "TIMG4_1",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1074536448,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PC13",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB0",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PB23",
+          "signal": "CCP0",
+          "pf": 4
+        },
+        {
+          "pin": "PA27",
+          "signal": "CCP0",
+          "pf": 5
+        },
+        {
+          "pin": "PC14",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB1",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PB24",
+          "signal": "CCP1",
+          "pf": 4
+        },
+        {
+          "pin": "PC2",
+          "signal": "CCP1",
+          "pf": 5
+        }
+      ]
+    },
+    "TIMG4_2": {
+      "name": "TIMG4_2",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1075314688,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA21",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PA29",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PA5",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB10",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB2",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB26",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB6",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PC6",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PA22",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PA30",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PA6",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB11",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB27",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB3",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB7",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PC7",
+          "signal": "CCP1",
+          "pf": 2
+        }
+      ]
+    },
+    "TIMG4_3": {
+      "name": "TIMG4_3",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1075322880,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA17",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PA26",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB15",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PA27",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PA7",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB16",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB19",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PC3",
+          "signal": "CCP1",
+          "pf": 2
+        }
+      ]
+    },
+    "TIMG8_0": {
+      "name": "TIMG8_0",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1075331072,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA3",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB21",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PC0",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB15",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PA2",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB22",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PC1",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB16",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PA15",
+          "signal": "IDX",
+          "pf": 2
+        },
+        {
+          "pin": "PB14",
+          "signal": "IDX",
+          "pf": 2
+        },
+        {
+          "pin": "PB31",
+          "signal": "IDX",
+          "pf": 2
+        },
+        {
+          "pin": "PA1",
+          "signal": "IDX",
+          "pf": 7
+        }
+      ]
+    },
+    "TIMG8_1": {
+      "name": "TIMG8_1",
+      "type": "Tim",
+      "version": "v1",
+      "address": 1075339264,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PC10",
+          "signal": "CCP0",
+          "pf": 2
+        },
+        {
+          "pin": "PB29",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PB7",
+          "signal": "CCP0",
+          "pf": 3
+        },
+        {
+          "pin": "PB9",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PC11",
+          "signal": "CCP1",
+          "pf": 2
+        },
+        {
+          "pin": "PB30",
+          "signal": "CCP1",
+          "pf": 3
+        },
+        {
+          "pin": "PB8",
+          "signal": "IDX",
+          "pf": 2
+        },
+        {
+          "pin": "PC25",
+          "signal": "IDX",
+          "pf": 2
+        },
+        {
+          "pin": "PB31",
+          "signal": "IDX",
+          "pf": 6
+        }
+      ]
+    },
+    "TRNG": {
+      "name": "TRNG",
+      "type": "Trng",
+      "version": "v1",
+      "address": 1074020352,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "UC12": {
+      "name": "UC12",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1080590336,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PC14",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA30",
+          "signal": "CTS",
+          "pf": 5
+        },
+        {
+          "pin": "PB6",
+          "signal": "CTS",
+          "pf": 6
+        },
+        {
+          "pin": "PA9",
+          "signal": "CTS",
+          "pf": 7
+        },
+        {
+          "pin": "PC13",
+          "signal": "RTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA29",
+          "signal": "RTS",
+          "pf": 5
+        },
+        {
+          "pin": "PA8",
+          "signal": "RTS",
+          "pf": 7
+        },
+        {
+          "pin": "PB7",
+          "signal": "RTS",
+          "pf": 7
+        },
+        {
+          "pin": "PA2",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA20",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PB1",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA1",
+          "signal": "RX",
+          "pf": 5
+        },
+        {
+          "pin": "PA11",
+          "signal": "RX",
+          "pf": 7
+        },
+        {
+          "pin": "PB16",
+          "signal": "RX",
+          "pf": 8
+        },
+        {
+          "pin": "PA14",
+          "signal": "RX",
+          "pf": 9
+        },
+        {
+          "pin": "PA19",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PB0",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PC28",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PA0",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PA28",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PA10",
+          "signal": "TX",
+          "pf": 7
+        },
+        {
+          "pin": "PB15",
+          "signal": "TX",
+          "pf": 8
+        },
+        {
+          "pin": "PA13",
+          "signal": "TX",
+          "pf": 9
+        }
+      ]
+    },
+    "UC12_UART": {
+      "name": "UC12_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1080066048,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_0": {
+      "name": "UC13_0",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1080598528,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PC8",
+          "signal": "CS0",
+          "pf": 3
+        },
+        {
+          "pin": "PB28",
+          "signal": "CS0",
+          "pf": 4
+        },
+        {
+          "pin": "PB4",
+          "signal": "CS0",
+          "pf": 4
+        },
+        {
+          "pin": "PA23",
+          "signal": "CS0",
+          "pf": 5
+        },
+        {
+          "pin": "PA26",
+          "signal": "CS0",
+          "pf": 6
+        },
+        {
+          "pin": "PC2",
+          "signal": "CS0",
+          "pf": 6
+        },
+        {
+          "pin": "PA12",
+          "signal": "CS0",
+          "pf": 7
+        },
+        {
+          "pin": "PC8",
+          "signal": "CTS",
+          "pf": 3
+        },
+        {
+          "pin": "PB28",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PB4",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA23",
+          "signal": "CTS",
+          "pf": 5
+        },
+        {
+          "pin": "PA26",
+          "signal": "CTS",
+          "pf": 6
+        },
+        {
+          "pin": "PC2",
+          "signal": "CTS",
+          "pf": 6
+        },
+        {
+          "pin": "PA12",
+          "signal": "CTS",
+          "pf": 7
+        },
+        {
+          "pin": "PB12",
+          "signal": "PICO",
+          "pf": 3
+        },
+        {
+          "pin": "PC3",
+          "signal": "PICO",
+          "pf": 4
+        },
+        {
+          "pin": "PC6",
+          "signal": "PICO",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "PICO",
+          "pf": 5
+        },
+        {
+          "pin": "PA26",
+          "signal": "PICO",
+          "pf": 5
+        },
+        {
+          "pin": "PB30",
+          "signal": "PICO",
+          "pf": 5
+        },
+        {
+          "pin": "PB9",
+          "signal": "PICO",
+          "pf": 6
+        },
+        {
+          "pin": "PB22",
+          "signal": "PICO",
+          "pf": 7
+        },
+        {
+          "pin": "PA14",
+          "signal": "PICO",
+          "pf": 8
+        },
+        {
+          "pin": "PB8",
+          "signal": "PICO",
+          "pf": 8
+        },
+        {
+          "pin": "PC9",
+          "signal": "POCI",
+          "pf": 3
+        },
+        {
+          "pin": "PB5",
+          "signal": "POCI",
+          "pf": 4
+        },
+        {
+          "pin": "PA16",
+          "signal": "POCI",
+          "pf": 5
+        },
+        {
+          "pin": "PA24",
+          "signal": "POCI",
+          "pf": 5
+        },
+        {
+          "pin": "PB29",
+          "signal": "POCI",
+          "pf": 5
+        },
+        {
+          "pin": "PB14",
+          "signal": "POCI",
+          "pf": 7
+        },
+        {
+          "pin": "PA13",
+          "signal": "POCI",
+          "pf": 8
+        },
+        {
+          "pin": "PB7",
+          "signal": "POCI",
+          "pf": 8
+        },
+        {
+          "pin": "PC9",
+          "signal": "RTS",
+          "pf": 3
+        },
+        {
+          "pin": "PB5",
+          "signal": "RTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA16",
+          "signal": "RTS",
+          "pf": 5
+        },
+        {
+          "pin": "PA24",
+          "signal": "RTS",
+          "pf": 5
+        },
+        {
+          "pin": "PB29",
+          "signal": "RTS",
+          "pf": 5
+        },
+        {
+          "pin": "PB14",
+          "signal": "RTS",
+          "pf": 7
+        },
+        {
+          "pin": "PA13",
+          "signal": "RTS",
+          "pf": 8
+        },
+        {
+          "pin": "PB7",
+          "signal": "RTS",
+          "pf": 8
+        },
+        {
+          "pin": "PA25",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PB13",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PC2",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PC7",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA17",
+          "signal": "RX",
+          "pf": 5
+        },
+        {
+          "pin": "PB31",
+          "signal": "RX",
+          "pf": 5
+        },
+        {
+          "pin": "PA13",
+          "signal": "RX",
+          "pf": 7
+        },
+        {
+          "pin": "PB23",
+          "signal": "RX",
+          "pf": 7
+        },
+        {
+          "pin": "PB8",
+          "signal": "RX",
+          "pf": 7
+        },
+        {
+          "pin": "PB9",
+          "signal": "RX",
+          "pf": 7
+        },
+        {
+          "pin": "PA25",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PB13",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PC2",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PC7",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PA17",
+          "signal": "SCL",
+          "pf": 5
+        },
+        {
+          "pin": "PB31",
+          "signal": "SCL",
+          "pf": 5
+        },
+        {
+          "pin": "PA13",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PB23",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PB8",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PB9",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PA25",
+          "signal": "SCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PB13",
+          "signal": "SCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PC2",
+          "signal": "SCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PC7",
+          "signal": "SCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PA17",
+          "signal": "SCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PB31",
+          "signal": "SCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PA13",
+          "signal": "SCLK",
+          "pf": 7
+        },
+        {
+          "pin": "PB23",
+          "signal": "SCLK",
+          "pf": 7
+        },
+        {
+          "pin": "PB8",
+          "signal": "SCLK",
+          "pf": 7
+        },
+        {
+          "pin": "PB9",
+          "signal": "SCLK",
+          "pf": 7
+        },
+        {
+          "pin": "PB12",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PC3",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PC6",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PA26",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PB30",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PB9",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PB22",
+          "signal": "SDA",
+          "pf": 7
+        },
+        {
+          "pin": "PA14",
+          "signal": "SDA",
+          "pf": 8
+        },
+        {
+          "pin": "PB8",
+          "signal": "SDA",
+          "pf": 8
+        },
+        {
+          "pin": "PB12",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PC3",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PC6",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PA26",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PB30",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PB9",
+          "signal": "TX",
+          "pf": 6
+        },
+        {
+          "pin": "PB22",
+          "signal": "TX",
+          "pf": 7
+        },
+        {
+          "pin": "PA14",
+          "signal": "TX",
+          "pf": 8
+        },
+        {
+          "pin": "PB8",
+          "signal": "TX",
+          "pf": 8
+        }
+      ]
+    },
+    "UC13_0_I2CC": {
+      "name": "UC13_0_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1080205312,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_0_I2CT": {
+      "name": "UC13_0_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1080336384,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_0_SPI": {
+      "name": "UC13_0_SPI",
+      "type": "UnicommSpi",
+      "version": "v1",
+      "address": 1080467456,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_0_UART": {
+      "name": "UC13_0_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1080074240,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_1": {
+      "name": "UC13_1",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1081606144,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PB2",
+          "signal": "CS0",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "CS0",
+          "pf": 6
+        },
+        {
+          "pin": "PA4",
+          "signal": "CS0",
+          "pf": 6
+        },
+        {
+          "pin": "PB2",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "CTS",
+          "pf": 6
+        },
+        {
+          "pin": "PA4",
+          "signal": "CTS",
+          "pf": 6
+        },
+        {
+          "pin": "PB17",
+          "signal": "PICO",
+          "pf": 3
+        },
+        {
+          "pin": "PC13",
+          "signal": "PICO",
+          "pf": 3
+        },
+        {
+          "pin": "PA23",
+          "signal": "PICO",
+          "pf": 4
+        },
+        {
+          "pin": "PB4",
+          "signal": "PICO",
+          "pf": 5
+        },
+        {
+          "pin": "PA21",
+          "signal": "PICO",
+          "pf": 6
+        },
+        {
+          "pin": "PB15",
+          "signal": "PICO",
+          "pf": 7
+        },
+        {
+          "pin": "PB3",
+          "signal": "POCI",
+          "pf": 4
+        },
+        {
+          "pin": "PB5",
+          "signal": "POCI",
+          "pf": 5
+        },
+        {
+          "pin": "PA2",
+          "signal": "POCI",
+          "pf": 6
+        },
+        {
+          "pin": "PA25",
+          "signal": "POCI",
+          "pf": 6
+        },
+        {
+          "pin": "PB3",
+          "signal": "RTS",
+          "pf": 4
+        },
+        {
+          "pin": "PB5",
+          "signal": "RTS",
+          "pf": 5
+        },
+        {
+          "pin": "PA2",
+          "signal": "RTS",
+          "pf": 6
+        },
+        {
+          "pin": "PA25",
+          "signal": "RTS",
+          "pf": 6
+        },
+        {
+          "pin": "PB18",
+          "signal": "RX",
+          "pf": 3
+        },
+        {
+          "pin": "PC14",
+          "signal": "RX",
+          "pf": 3
+        },
+        {
+          "pin": "PA24",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA22",
+          "signal": "RX",
+          "pf": 6
+        },
+        {
+          "pin": "PB16",
+          "signal": "RX",
+          "pf": 7
+        },
+        {
+          "pin": "PA10",
+          "signal": "RX",
+          "pf": 8
+        },
+        {
+          "pin": "PB18",
+          "signal": "SCL",
+          "pf": 3
+        },
+        {
+          "pin": "PC14",
+          "signal": "SCL",
+          "pf": 3
+        },
+        {
+          "pin": "PA24",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PA22",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PB16",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PA10",
+          "signal": "SCL",
+          "pf": 8
+        },
+        {
+          "pin": "PB18",
+          "signal": "SCLK",
+          "pf": 3
+        },
+        {
+          "pin": "PC14",
+          "signal": "SCLK",
+          "pf": 3
+        },
+        {
+          "pin": "PA24",
+          "signal": "SCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PA22",
+          "signal": "SCLK",
+          "pf": 6
+        },
+        {
+          "pin": "PB16",
+          "signal": "SCLK",
+          "pf": 7
+        },
+        {
+          "pin": "PA10",
+          "signal": "SCLK",
+          "pf": 8
+        },
+        {
+          "pin": "PB17",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PC13",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PA23",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PB4",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PA21",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PB15",
+          "signal": "SDA",
+          "pf": 7
+        },
+        {
+          "pin": "PB17",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PC13",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PA23",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PB4",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PA21",
+          "signal": "TX",
+          "pf": 6
+        },
+        {
+          "pin": "PB15",
+          "signal": "TX",
+          "pf": 7
+        }
+      ]
+    },
+    "UC13_1_I2CC": {
+      "name": "UC13_1_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1081212928,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_1_I2CT": {
+      "name": "UC13_1_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1081344000,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_1_SPI": {
+      "name": "UC13_1_SPI",
+      "type": "UnicommSpi",
+      "version": "v1",
+      "address": 1081475072,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_1_UART": {
+      "name": "UC13_1_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1081081856,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_2": {
+      "name": "UC13_2",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1081614336,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PB12",
+          "signal": "CS0",
+          "pf": 4
+        },
+        {
+          "pin": "PA21",
+          "signal": "CS0",
+          "pf": 7
+        },
+        {
+          "pin": "PB12",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA21",
+          "signal": "CTS",
+          "pf": 7
+        },
+        {
+          "pin": "PB10",
+          "signal": "PICO",
+          "pf": 5
+        },
+        {
+          "pin": "PA24",
+          "signal": "PICO",
+          "pf": 7
+        },
+        {
+          "pin": "PB13",
+          "signal": "POCI",
+          "pf": 5
+        },
+        {
+          "pin": "PA22",
+          "signal": "POCI",
+          "pf": 7
+        },
+        {
+          "pin": "PB13",
+          "signal": "RTS",
+          "pf": 5
+        },
+        {
+          "pin": "PA22",
+          "signal": "RTS",
+          "pf": 7
+        },
+        {
+          "pin": "PB11",
+          "signal": "RX",
+          "pf": 5
+        },
+        {
+          "pin": "PA23",
+          "signal": "RX",
+          "pf": 7
+        },
+        {
+          "pin": "PB11",
+          "signal": "SCL",
+          "pf": 5
+        },
+        {
+          "pin": "PA23",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PB11",
+          "signal": "SCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PA23",
+          "signal": "SCLK",
+          "pf": 7
+        },
+        {
+          "pin": "PB10",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PA24",
+          "signal": "SDA",
+          "pf": 7
+        },
+        {
+          "pin": "PB10",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PA24",
+          "signal": "TX",
+          "pf": 7
+        }
+      ]
+    },
+    "UC13_2_I2CC": {
+      "name": "UC13_2_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1081221120,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_2_I2CT": {
+      "name": "UC13_2_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1081352192,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_2_SPI": {
+      "name": "UC13_2_SPI",
+      "type": "UnicommSpi",
+      "version": "v1",
+      "address": 1081483264,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_2_UART": {
+      "name": "UC13_2_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1081090048,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_3": {
+      "name": "UC13_3",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1081622528,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA28",
+          "signal": "CS0",
+          "pf": 4
+        },
+        {
+          "pin": "PB30",
+          "signal": "CS0",
+          "pf": 4
+        },
+        {
+          "pin": "PC2",
+          "signal": "CS0",
+          "pf": 7
+        },
+        {
+          "pin": "PA28",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PB30",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PC2",
+          "signal": "CTS",
+          "pf": 7
+        },
+        {
+          "pin": "PC29",
+          "signal": "PICO",
+          "pf": 3
+        },
+        {
+          "pin": "PA1",
+          "signal": "PICO",
+          "pf": 4
+        },
+        {
+          "pin": "PB29",
+          "signal": "PICO",
+          "pf": 4
+        },
+        {
+          "pin": "PA26",
+          "signal": "PICO",
+          "pf": 7
+        },
+        {
+          "pin": "PA29",
+          "signal": "POCI",
+          "pf": 4
+        },
+        {
+          "pin": "PB31",
+          "signal": "POCI",
+          "pf": 4
+        },
+        {
+          "pin": "PA2",
+          "signal": "POCI",
+          "pf": 7
+        },
+        {
+          "pin": "PA27",
+          "signal": "POCI",
+          "pf": 7
+        },
+        {
+          "pin": "PA29",
+          "signal": "RTS",
+          "pf": 4
+        },
+        {
+          "pin": "PB31",
+          "signal": "RTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA2",
+          "signal": "RTS",
+          "pf": 7
+        },
+        {
+          "pin": "PA27",
+          "signal": "RTS",
+          "pf": 7
+        },
+        {
+          "pin": "PC28",
+          "signal": "RX",
+          "pf": 2
+        },
+        {
+          "pin": "PB28",
+          "signal": "RX",
+          "pf": 3
+        },
+        {
+          "pin": "PA0",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA25",
+          "signal": "RX",
+          "pf": 5
+        },
+        {
+          "pin": "PC28",
+          "signal": "SCL",
+          "pf": 2
+        },
+        {
+          "pin": "PB28",
+          "signal": "SCL",
+          "pf": 3
+        },
+        {
+          "pin": "PA0",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PA25",
+          "signal": "SCL",
+          "pf": 5
+        },
+        {
+          "pin": "PC28",
+          "signal": "SCLK",
+          "pf": 2
+        },
+        {
+          "pin": "PB28",
+          "signal": "SCLK",
+          "pf": 3
+        },
+        {
+          "pin": "PA0",
+          "signal": "SCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PA25",
+          "signal": "SCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PC29",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PA1",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PB29",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PA26",
+          "signal": "SDA",
+          "pf": 7
+        },
+        {
+          "pin": "PC29",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PA1",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PB29",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PA26",
+          "signal": "TX",
+          "pf": 7
+        }
+      ]
+    },
+    "UC13_3_I2CC": {
+      "name": "UC13_3_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1081229312,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_3_I2CT": {
+      "name": "UC13_3_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1081360384,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_3_SPI": {
+      "name": "UC13_3_SPI",
+      "type": "UnicommSpi",
+      "version": "v1",
+      "address": 1081491456,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC13_3_UART": {
+      "name": "UC13_3_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1081098240,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC14": {
+      "name": "UC14",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1081630720,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PC25",
+          "signal": "CTS",
+          "pf": 3
+        },
+        {
+          "pin": "PB23",
+          "signal": "CTS",
+          "pf": 6
+        },
+        {
+          "pin": "PC26",
+          "signal": "RTS",
+          "pf": 3
+        },
+        {
+          "pin": "PB24",
+          "signal": "RTS",
+          "pf": 6
+        },
+        {
+          "pin": "PC10",
+          "signal": "RX",
+          "pf": 3
+        },
+        {
+          "pin": "PB21",
+          "signal": "RX",
+          "pf": 6
+        },
+        {
+          "pin": "PC10",
+          "signal": "SCL",
+          "pf": 3
+        },
+        {
+          "pin": "PB21",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PC11",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PB22",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PC11",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PB22",
+          "signal": "TX",
+          "pf": 6
+        }
+      ]
+    },
+    "UC14_I2CC": {
+      "name": "UC14_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1081237504,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC14_I2CT": {
+      "name": "UC14_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1081368576,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC14_UART": {
+      "name": "UC14_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1081106432,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC15_0": {
+      "name": "UC15_0",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1080573952,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA20",
+          "signal": "SCL",
+          "pf": 3
+        },
+        {
+          "pin": "PA1",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PA11",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PA19",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PA0",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PA10",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PA28",
+          "signal": "SDA",
+          "pf": 6
+        }
+      ]
+    },
+    "UC15_0_I2CC": {
+      "name": "UC15_0_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1080180736,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC15_0_I2CT": {
+      "name": "UC15_0_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1080311808,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC15_1": {
+      "name": "UC15_1",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1080582144,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA15",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PB2",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PA29",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PA4",
+          "signal": "SCL",
+          "pf": 7
+        },
+        {
+          "pin": "PA16",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PB3",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PA3",
+          "signal": "SDA",
+          "pf": 7
+        },
+        {
+          "pin": "PA30",
+          "signal": "SDA",
+          "pf": 7
+        }
+      ]
+    },
+    "UC15_1_I2CC": {
+      "name": "UC15_1_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1080188928,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC15_1_I2CT": {
+      "name": "UC15_1_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1080320000,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "UC1_0": {
+      "name": "UC1_0",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1079517184,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PA9",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PB25",
+          "signal": "CTS",
+          "pf": 4
+        },
+        {
+          "pin": "PB19",
+          "signal": "CTS",
+          "pf": 5
+        },
+        {
+          "pin": "PA14",
+          "signal": "CTS",
+          "pf": 7
+        },
+        {
+          "pin": "PA8",
+          "signal": "RTS",
+          "pf": 4
+        },
+        {
+          "pin": "PB26",
+          "signal": "RTS",
+          "pf": 4
+        },
+        {
+          "pin": "PA15",
+          "signal": "RTS",
+          "pf": 7
+        },
+        {
+          "pin": "PB1",
+          "signal": "RX",
+          "pf": 2
+        },
+        {
+          "pin": "PA1",
+          "signal": "RX",
+          "pf": 3
+        },
+        {
+          "pin": "PA11",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PB1",
+          "signal": "SCL",
+          "pf": 2
+        },
+        {
+          "pin": "PA1",
+          "signal": "SCL",
+          "pf": 3
+        },
+        {
+          "pin": "PA11",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PB0",
+          "signal": "SDA",
+          "pf": 2
+        },
+        {
+          "pin": "PA0",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PA28",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PA10",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PB0",
+          "signal": "TX",
+          "pf": 2
+        },
+        {
+          "pin": "PA0",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PA28",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PA10",
+          "signal": "TX",
+          "pf": 4
+        }
+      ]
+    },
+    "UC1_0_I2CC": {
+      "name": "UC1_0_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1079123968,
+      "power_domain": "Pd0",
+      "pins": [],
+      "sys_fentries": 16
+    },
+    "UC1_0_I2CT": {
+      "name": "UC1_0_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1079255040,
+      "power_domain": "Pd0",
+      "pins": [],
+      "sys_fentries": 16
+    },
+    "UC1_0_UART": {
+      "name": "UC1_0_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1078992896,
+      "power_domain": "Pd0",
+      "pins": [],
+      "sys_fentries": 16
+    },
+    "UC1_1": {
+      "name": "UC1_1",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1079525376,
+      "power_domain": "Pd0",
+      "pins": [
+        {
+          "pin": "PA21",
+          "signal": "CTS",
+          "pf": 5
+        },
+        {
+          "pin": "PB8",
+          "signal": "CTS",
+          "pf": 6
+        },
+        {
+          "pin": "PB9",
+          "signal": "RTS",
+          "pf": 5
+        },
+        {
+          "pin": "PA22",
+          "signal": "RTS",
+          "pf": 8
+        },
+        {
+          "pin": "PB5",
+          "signal": "RX",
+          "pf": 3
+        },
+        {
+          "pin": "PA15",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA4",
+          "signal": "RX",
+          "pf": 4
+        },
+        {
+          "pin": "PA9",
+          "signal": "RX",
+          "pf": 5
+        },
+        {
+          "pin": "PB2",
+          "signal": "RX",
+          "pf": 5
+        },
+        {
+          "pin": "PA29",
+          "signal": "RX",
+          "pf": 6
+        },
+        {
+          "pin": "PB7",
+          "signal": "RX",
+          "pf": 6
+        },
+        {
+          "pin": "PB5",
+          "signal": "SCL",
+          "pf": 3
+        },
+        {
+          "pin": "PA15",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PA18",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PA4",
+          "signal": "SCL",
+          "pf": 4
+        },
+        {
+          "pin": "PA9",
+          "signal": "SCL",
+          "pf": 5
+        },
+        {
+          "pin": "PB2",
+          "signal": "SCL",
+          "pf": 5
+        },
+        {
+          "pin": "PA29",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PB7",
+          "signal": "SCL",
+          "pf": 6
+        },
+        {
+          "pin": "PB4",
+          "signal": "SDA",
+          "pf": 3
+        },
+        {
+          "pin": "PA16",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PA17",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PA3",
+          "signal": "SDA",
+          "pf": 4
+        },
+        {
+          "pin": "PA8",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PB3",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PB6",
+          "signal": "SDA",
+          "pf": 5
+        },
+        {
+          "pin": "PA30",
+          "signal": "SDA",
+          "pf": 6
+        },
+        {
+          "pin": "PB4",
+          "signal": "TX",
+          "pf": 3
+        },
+        {
+          "pin": "PA16",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PA17",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PA3",
+          "signal": "TX",
+          "pf": 4
+        },
+        {
+          "pin": "PA8",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PB3",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PB6",
+          "signal": "TX",
+          "pf": 5
+        },
+        {
+          "pin": "PA30",
+          "signal": "TX",
+          "pf": 6
+        }
+      ]
+    },
+    "UC1_1_I2CC": {
+      "name": "UC1_1_I2CC",
+      "type": "UnicommI2cc",
+      "version": "v1",
+      "address": 1079132160,
+      "power_domain": "Pd0",
+      "pins": [],
+      "sys_fentries": 16
+    },
+    "UC1_1_I2CT": {
+      "name": "UC1_1_I2CT",
+      "type": "UnicommI2ct",
+      "version": "v1",
+      "address": 1079263232,
+      "power_domain": "Pd0",
+      "pins": [],
+      "sys_fentries": 16
+    },
+    "UC1_1_UART": {
+      "name": "UC1_1_UART",
+      "type": "UnicommUart",
+      "version": "v1",
+      "address": 1079001088,
+      "power_domain": "Pd0",
+      "pins": [],
+      "sys_fentries": 16
+    },
+    "UC2": {
+      "name": "UC2",
+      "type": "Unicomm",
+      "version": "v1",
+      "address": 1080557568,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA2",
+          "signal": "CS0",
+          "pf": 5
+        },
+        {
+          "pin": "PC7",
+          "signal": "CS0",
+          "pf": 5
+        },
+        {
+          "pin": "PC2",
+          "signal": "CS0",
+          "pf": 8
+        },
+        {
+          "pin": "PA3",
+          "signal": "CS1",
+          "pf": 5
+        },
+        {
+          "pin": "PC6",
+          "signal": "CS1",
+          "pf": 5
+        },
+        {
+          "pin": "PB6",
+          "signal": "CS1",
+          "pf": 7
+        },
+        {
+          "pin": "PA27",
+          "signal": "CS1",
+          "pf": 8
+        },
+        {
+          "pin": "PA24",
+          "signal": "CS2",
+          "pf": 6
+        },
+        {
+          "pin": "PB20",
+          "signal": "CS2",
+          "pf": 6
+        },
+        {
+          "pin": "PA23",
+          "signal": "CS3",
+          "pf": 6
+        },
+        {
+          "pin": "PB24",
+          "signal": "CS3",
+          "pf": 7
+        },
+        {
+          "pin": "PB17",
+          "signal": "PICO",
+          "pf": 4
+        },
+        {
+          "pin": "PA5",
+          "signal": "PICO",
+          "pf": 5
+        },
+        {
+          "pin": "PA9",
+          "signal": "PICO",
+          "pf": 6
+        },
+        {
+          "pin": "PB19",
+          "signal": "POCI",
+          "pf": 4
+        },
+        {
+          "pin": "PA10",
+          "signal": "POCI",
+          "pf": 5
+        },
+        {
+          "pin": "PA4",
+          "signal": "POCI",
+          "pf": 5
+        },
+        {
+          "pin": "PB5",
+          "signal": "POCI",
+          "pf": 6
+        },
+        {
+          "pin": "PB18",
+          "signal": "SCLK",
+          "pf": 4
+        },
+        {
+          "pin": "PA11",
+          "signal": "SCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PA6",
+          "signal": "SCLK",
+          "pf": 5
+        },
+        {
+          "pin": "PA8",
+          "signal": "SCLK",
+          "pf": 6
+        }
+      ]
+    },
+    "UC2_SPI": {
+      "name": "UC2_SPI",
+      "type": "UnicommSpi",
+      "version": "v1",
+      "address": 1080426496,
+      "power_domain": "Pd1",
+      "pins": [],
+      "sys_fentries": 4
+    },
+    "VREF": {
+      "name": "VREF",
+      "type": "Vref",
+      "address": 1074692096,
+      "power_domain": "Pd1",
+      "pins": [
+        {
+          "pin": "PA23",
+          "signal": "VREF+",
+          "pf": 0
+        },
+        {
+          "pin": "PA21",
+          "signal": "VREF-",
+          "pf": 0
+        }
+      ]
+    },
+    "WUC": {
+      "name": "WUC",
+      "type": "Wuc",
+      "address": 1078083584,
+      "power_domain": "Pd1",
+      "pins": []
+    },
+    "WWDT0": {
+      "name": "WWDT0",
+      "type": "Wwdt",
+      "version": "v1",
+      "address": 1074593792,
+      "power_domain": "Pd0",
+      "pins": []
+    }
+  },
+  "interrupts": {
+    "-14": {
+      "name": "NonMaskableInt",
+      "num": -14,
+      "group": {}
+    },
+    "-13": {
+      "name": "HardFault",
+      "num": -13,
+      "group": {}
+    },
+    "-12": {
+      "name": "MemoryManagement",
+      "num": -12,
+      "group": {}
+    },
+    "-11": {
+      "name": "BusFault",
+      "num": -11,
+      "group": {}
+    },
+    "-10": {
+      "name": "UsageFault",
+      "num": -10,
+      "group": {}
+    },
+    "-9": {
+      "name": "SecureFault",
+      "num": -9,
+      "group": {}
+    },
+    "-5": {
+      "name": "SVCall",
+      "num": -5,
+      "group": {}
+    },
+    "-2": {
+      "name": "PendSV",
+      "num": -2,
+      "group": {}
+    },
+    "-1": {
+      "name": "SysTick",
+      "num": -1,
+      "group": {}
+    },
+    "0": {
+      "name": "SYSCTL",
+      "num": 0,
+      "group": {}
+    },
+    "1": {
+      "name": "DEBUGSS",
+      "num": 1,
+      "group": {}
+    },
+    "2": {
+      "name": "FLASHCTL",
+      "num": 2,
+      "group": {}
+    },
+    "3": {
+      "name": "WWDT0",
+      "num": 3,
+      "group": {}
+    },
+    "6": {
+      "name": "GPIOA",
+      "num": 6,
+      "group": {}
+    },
+    "7": {
+      "name": "GPIOB",
+      "num": 7,
+      "group": {}
+    },
+    "8": {
+      "name": "GPIOC",
+      "num": 8,
+      "group": {}
+    },
+    "9": {
+      "name": "ADC0_INT_PUB1",
+      "num": 9,
+      "group": {}
+    },
+    "10": {
+      "name": "ADC0_INT_PUB2",
+      "num": 10,
+      "group": {}
+    },
+    "11": {
+      "name": "ADC0_INT_PUB3",
+      "num": 11,
+      "group": {}
+    },
+    "12": {
+      "name": "ADC0_INT_PUB4",
+      "num": 12,
+      "group": {}
+    },
+    "13": {
+      "name": "ADC0_EVT_INT_PUB1",
+      "num": 13,
+      "group": {}
+    },
+    "14": {
+      "name": "ADC1_INT_PUB1",
+      "num": 14,
+      "group": {}
+    },
+    "15": {
+      "name": "ADC1_INT_PUB2",
+      "num": 15,
+      "group": {}
+    },
+    "16": {
+      "name": "ADC1_INT_PUB3",
+      "num": 16,
+      "group": {}
+    },
+    "17": {
+      "name": "ADC1_INT_PUB4",
+      "num": 17,
+      "group": {}
+    },
+    "18": {
+      "name": "ADC1_EVT_INT_PUB1",
+      "num": 18,
+      "group": {}
+    },
+    "19": {
+      "name": "CANFD0",
+      "num": 19,
+      "group": {}
+    },
+    "20": {
+      "name": "TIMA0_0",
+      "num": 20,
+      "group": {}
+    },
+    "21": {
+      "name": "TIMG4_0",
+      "num": 21,
+      "group": {}
+    },
+    "22": {
+      "name": "TIMG4_1",
+      "num": 22,
+      "group": {}
+    },
+    "23": {
+      "name": "TIMG8_0",
+      "num": 23,
+      "group": {}
+    },
+    "24": {
+      "name": "TIMG12_0",
+      "num": 24,
+      "group": {}
+    },
+    "25": {
+      "name": "UC1_0",
+      "num": 25,
+      "group": {}
+    },
+    "26": {
+      "name": "UC1_1",
+      "num": 26,
+      "group": {}
+    },
+    "27": {
+      "name": "UC2",
+      "num": 27,
+      "group": {}
+    },
+    "28": {
+      "name": "UC15_0",
+      "num": 28,
+      "group": {}
+    },
+    "29": {
+      "name": "UC15_1",
+      "num": 29,
+      "group": {}
+    },
+    "30": {
+      "name": "UC12",
+      "num": 30,
+      "group": {}
+    },
+    "31": {
+      "name": "UC13_0",
+      "num": 31,
+      "group": {}
+    },
+    "32": {
+      "name": "UC14",
+      "num": 32,
+      "group": {}
+    },
+    "33": {
+      "name": "CANFD1",
+      "num": 33,
+      "group": {}
+    },
+    "34": {
+      "name": "TIMA0_1",
+      "num": 34,
+      "group": {}
+    },
+    "35": {
+      "name": "TIMG4_2",
+      "num": 35,
+      "group": {}
+    },
+    "36": {
+      "name": "TIMG4_3",
+      "num": 36,
+      "group": {}
+    },
+    "37": {
+      "name": "TIMG8_1",
+      "num": 37,
+      "group": {}
+    },
+    "38": {
+      "name": "COMP0",
+      "num": 38,
+      "group": {}
+    },
+    "39": {
+      "name": "COMP1",
+      "num": 39,
+      "group": {}
+    },
+    "40": {
+      "name": "TRNG",
+      "num": 40,
+      "group": {}
+    },
+    "41": {
+      "name": "AESADV",
+      "num": 41,
+      "group": {}
+    },
+    "42": {
+      "name": "LFSS",
+      "num": 42,
+      "group": {}
+    },
+    "43": {
+      "name": "DMA0",
+      "num": 43,
+      "group": {}
+    },
+    "44": {
+      "name": "DMA1",
+      "num": 44,
+      "group": {}
+    },
+    "45": {
+      "name": "I2S0",
+      "num": 45,
+      "group": {}
+    },
+    "46": {
+      "name": "I2S1",
+      "num": 46,
+      "group": {}
+    },
+    "47": {
+      "name": "QSPI",
+      "num": 47,
+      "group": {}
+    },
+    "48": {
+      "name": "SHAW",
+      "num": 48,
+      "group": {}
+    },
+    "49": {
+      "name": "PKA",
+      "num": 49,
+      "group": {}
+    },
+    "50": {
+      "name": "UC13_1",
+      "num": 50,
+      "group": {}
+    },
+    "51": {
+      "name": "UC13_2",
+      "num": 51,
+      "group": {}
+    },
+    "52": {
+      "name": "UC13_3",
+      "num": 52,
+      "group": {}
+    }
+  },
+  "dma_channels": {
+    "0": {
+      "dma": 0,
+      "channel": 0,
+      "full": true
+    },
+    "1": {
+      "dma": 0,
+      "channel": 1,
+      "full": true
+    },
+    "2": {
+      "dma": 0,
+      "channel": 2,
+      "full": false
+    },
+    "3": {
+      "dma": 0,
+      "channel": 3,
+      "full": false
+    },
+    "16": {
+      "dma": 1,
+      "channel": 0,
+      "full": true
+    },
+    "17": {
+      "dma": 1,
+      "channel": 1,
+      "full": true
+    },
+    "18": {
+      "dma": 1,
+      "channel": 2,
+      "full": true
+    },
+    "19": {
+      "dma": 1,
+      "channel": 3,
+      "full": true
+    },
+    "20": {
+      "dma": 1,
+      "channel": 4,
+      "full": true
+    },
+    "21": {
+      "dma": 1,
+      "channel": 5,
+      "full": true
+    },
+    "22": {
+      "dma": 1,
+      "channel": 6,
+      "full": false
+    },
+    "23": {
+      "dma": 1,
+      "channel": 7,
+      "full": false
+    },
+    "24": {
+      "dma": 1,
+      "channel": 8,
+      "full": false
+    },
+    "25": {
+      "dma": 1,
+      "channel": 9,
+      "full": false
+    },
+    "26": {
+      "dma": 1,
+      "channel": 10,
+      "full": false
+    },
+    "27": {
+      "dma": 1,
+      "channel": 11,
+      "full": false
+    }
+  },
+  "adc_memctl": 0,
+  "adc_vrsel": 5,
+  "nvic_prio_bits": 6
+}

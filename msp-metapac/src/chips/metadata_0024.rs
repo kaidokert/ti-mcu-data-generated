@@ -2339,50 +2339,62 @@ pub(crate) static INTERRUPT_GROUPS: &[InterruptGroup] = &[
 ];
 pub(crate) static DMA_CHANNELS: &[DmaChannel] = &[
     DmaChannel {
+        dma: 0,
         number: 0,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 1,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 2,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 3,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 4,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 5,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 6,
         full: false,
     },
     DmaChannel {
+        dma: 0,
         number: 7,
         full: false,
     },
     DmaChannel {
+        dma: 0,
         number: 8,
         full: false,
     },
     DmaChannel {
+        dma: 0,
         number: 9,
         full: false,
     },
     DmaChannel {
+        dma: 0,
         number: 10,
         full: false,
     },
     DmaChannel {
+        dma: 0,
         number: 11,
         full: false,
     },
