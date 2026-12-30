@@ -5573,5 +5573,6 @@
     }
   },
   "adc_memctl": 12,
-  "adc_vrsel": 5
+  "adc_vrsel": 5,
+  "nvic_prio_bits": 2
 }

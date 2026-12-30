@@ -61,12 +61,7 @@ impl TryFrom<u8> for Group1 {
 }
 #[cfg(feature = "rt")]
 mod _vectors {
-    extern "C" {
-        fn NonMaskableInt();
-        fn HardFault();
-        fn SVCall();
-        fn PendSV();
-        fn SysTick();
+    unsafe extern "C" {
         fn GROUP0();
         fn GROUP1();
         fn TIMG1();
@@ -86,8 +81,8 @@ mod _vectors {
         _handler: unsafe extern "C" fn(),
         _reserved: u32,
     }
-    #[link_section = ".vector_table.interrupts"]
-    #[no_mangle]
+    #[unsafe(link_section = ".vector_table.interrupts")]
+    #[unsafe(no_mangle)]
     pub static __INTERRUPTS: [Vector; 32] = [
         Vector { _handler: GROUP0 },
         Vector { _handler: GROUP1 },
