@@ -392,301 +392,6 @@
       ]
     },
     {
-      "name": "VQFN-48",
-      "chip": "mspm0g3506rgz",
-      "package": "RGZ",
-      "pins": [
-        {
-          "position": "1",
-          "signals": [
-            "PA0"
-          ]
-        },
-        {
-          "position": "10",
-          "signals": [
-            "PA4"
-          ]
-        },
-        {
-          "position": "11",
-          "signals": [
-            "PA5"
-          ]
-        },
-        {
-          "position": "12",
-          "signals": [
-            "PA6"
-          ]
-        },
-        {
-          "position": "13",
-          "signals": [
-            "PA7"
-          ]
-        },
-        {
-          "position": "14",
-          "signals": [
-            "PB2"
-          ]
-        },
-        {
-          "position": "15",
-          "signals": [
-            "PB3"
-          ]
-        },
-        {
-          "position": "16",
-          "signals": [
-            "PA8"
-          ]
-        },
-        {
-          "position": "17",
-          "signals": [
-            "PA9"
-          ]
-        },
-        {
-          "position": "18",
-          "signals": [
-            "PA10"
-          ]
-        },
-        {
-          "position": "19",
-          "signals": [
-            "PA11"
-          ]
-        },
-        {
-          "position": "2",
-          "signals": [
-            "PA1"
-          ]
-        },
-        {
-          "position": "20",
-          "signals": [
-            "PB6"
-          ]
-        },
-        {
-          "position": "21",
-          "signals": [
-            "PB7"
-          ]
-        },
-        {
-          "position": "22",
-          "signals": [
-            "PB8"
-          ]
-        },
-        {
-          "position": "23",
-          "signals": [
-            "PB9"
-          ]
-        },
-        {
-          "position": "24",
-          "signals": [
-            "PB14"
-          ]
-        },
-        {
-          "position": "25",
-          "signals": [
-            "PB15"
-          ]
-        },
-        {
-          "position": "26",
-          "signals": [
-            "PB16"
-          ]
-        },
-        {
-          "position": "27",
-          "signals": [
-            "PA12"
-          ]
-        },
-        {
-          "position": "28",
-          "signals": [
-            "PA13"
-          ]
-        },
-        {
-          "position": "29",
-          "signals": [
-            "PA14"
-          ]
-        },
-        {
-          "position": "3",
-          "signals": [
-            "PA28"
-          ]
-        },
-        {
-          "position": "30",
-          "signals": [
-            "PA15"
-          ]
-        },
-        {
-          "position": "31",
-          "signals": [
-            "PA16"
-          ]
-        },
-        {
-          "position": "32",
-          "signals": [
-            "PA17"
-          ]
-        },
-        {
-          "position": "33",
-          "signals": [
-            "PA18"
-          ]
-        },
-        {
-          "position": "34",
-          "signals": [
-            "PA19"
-          ]
-        },
-        {
-          "position": "35",
-          "signals": [
-            "PA20"
-          ]
-        },
-        {
-          "position": "36",
-          "signals": [
-            "PB17"
-          ]
-        },
-        {
-          "position": "37",
-          "signals": [
-            "PB18"
-          ]
-        },
-        {
-          "position": "38",
-          "signals": [
-            "PB19"
-          ]
-        },
-        {
-          "position": "39",
-          "signals": [
-            "PA21"
-          ]
-        },
-        {
-          "position": "4",
-          "signals": [
-            "NRST"
-          ]
-        },
-        {
-          "position": "40",
-          "signals": [
-            "PA22"
-          ]
-        },
-        {
-          "position": "41",
-          "signals": [
-            "PB20"
-          ]
-        },
-        {
-          "position": "42",
-          "signals": [
-            "PB24"
-          ]
-        },
-        {
-          "position": "43",
-          "signals": [
-            "PA23"
-          ]
-        },
-        {
-          "position": "44",
-          "signals": [
-            "PA24"
-          ]
-        },
-        {
-          "position": "45",
-          "signals": [
-            "PA25"
-          ]
-        },
-        {
-          "position": "46",
-          "signals": [
-            "PA26"
-          ]
-        },
-        {
-          "position": "47",
-          "signals": [
-            "PA27"
-          ]
-        },
-        {
-          "position": "48",
-          "signals": [
-            "VCORE"
-          ]
-        },
-        {
-          "position": "5",
-          "signals": [
-            "PA31"
-          ]
-        },
-        {
-          "position": "6",
-          "signals": [
-            "VDD"
-          ]
-        },
-        {
-          "position": "7",
-          "signals": [
-            "VSS"
-          ]
-        },
-        {
-          "position": "8",
-          "signals": [
-            "PA2"
-          ]
-        },
-        {
-          "position": "9",
-          "signals": [
-            "PA3"
-          ]
-        }
-      ]
-    },
-    {
       "name": "LQFP-48",
       "chip": "mspm0g3506pt",
       "package": "PT",
@@ -1368,6 +1073,301 @@
           "position": "9",
           "signals": [
             "PA16"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VQFN-48",
+      "chip": "mspm0g3506rgz",
+      "package": "RGZ",
+      "pins": [
+        {
+          "position": "1",
+          "signals": [
+            "PA0"
+          ]
+        },
+        {
+          "position": "10",
+          "signals": [
+            "PA4"
+          ]
+        },
+        {
+          "position": "11",
+          "signals": [
+            "PA5"
+          ]
+        },
+        {
+          "position": "12",
+          "signals": [
+            "PA6"
+          ]
+        },
+        {
+          "position": "13",
+          "signals": [
+            "PA7"
+          ]
+        },
+        {
+          "position": "14",
+          "signals": [
+            "PB2"
+          ]
+        },
+        {
+          "position": "15",
+          "signals": [
+            "PB3"
+          ]
+        },
+        {
+          "position": "16",
+          "signals": [
+            "PA8"
+          ]
+        },
+        {
+          "position": "17",
+          "signals": [
+            "PA9"
+          ]
+        },
+        {
+          "position": "18",
+          "signals": [
+            "PA10"
+          ]
+        },
+        {
+          "position": "19",
+          "signals": [
+            "PA11"
+          ]
+        },
+        {
+          "position": "2",
+          "signals": [
+            "PA1"
+          ]
+        },
+        {
+          "position": "20",
+          "signals": [
+            "PB6"
+          ]
+        },
+        {
+          "position": "21",
+          "signals": [
+            "PB7"
+          ]
+        },
+        {
+          "position": "22",
+          "signals": [
+            "PB8"
+          ]
+        },
+        {
+          "position": "23",
+          "signals": [
+            "PB9"
+          ]
+        },
+        {
+          "position": "24",
+          "signals": [
+            "PB14"
+          ]
+        },
+        {
+          "position": "25",
+          "signals": [
+            "PB15"
+          ]
+        },
+        {
+          "position": "26",
+          "signals": [
+            "PB16"
+          ]
+        },
+        {
+          "position": "27",
+          "signals": [
+            "PA12"
+          ]
+        },
+        {
+          "position": "28",
+          "signals": [
+            "PA13"
+          ]
+        },
+        {
+          "position": "29",
+          "signals": [
+            "PA14"
+          ]
+        },
+        {
+          "position": "3",
+          "signals": [
+            "PA28"
+          ]
+        },
+        {
+          "position": "30",
+          "signals": [
+            "PA15"
+          ]
+        },
+        {
+          "position": "31",
+          "signals": [
+            "PA16"
+          ]
+        },
+        {
+          "position": "32",
+          "signals": [
+            "PA17"
+          ]
+        },
+        {
+          "position": "33",
+          "signals": [
+            "PA18"
+          ]
+        },
+        {
+          "position": "34",
+          "signals": [
+            "PA19"
+          ]
+        },
+        {
+          "position": "35",
+          "signals": [
+            "PA20"
+          ]
+        },
+        {
+          "position": "36",
+          "signals": [
+            "PB17"
+          ]
+        },
+        {
+          "position": "37",
+          "signals": [
+            "PB18"
+          ]
+        },
+        {
+          "position": "38",
+          "signals": [
+            "PB19"
+          ]
+        },
+        {
+          "position": "39",
+          "signals": [
+            "PA21"
+          ]
+        },
+        {
+          "position": "4",
+          "signals": [
+            "NRST"
+          ]
+        },
+        {
+          "position": "40",
+          "signals": [
+            "PA22"
+          ]
+        },
+        {
+          "position": "41",
+          "signals": [
+            "PB20"
+          ]
+        },
+        {
+          "position": "42",
+          "signals": [
+            "PB24"
+          ]
+        },
+        {
+          "position": "43",
+          "signals": [
+            "PA23"
+          ]
+        },
+        {
+          "position": "44",
+          "signals": [
+            "PA24"
+          ]
+        },
+        {
+          "position": "45",
+          "signals": [
+            "PA25"
+          ]
+        },
+        {
+          "position": "46",
+          "signals": [
+            "PA26"
+          ]
+        },
+        {
+          "position": "47",
+          "signals": [
+            "PA27"
+          ]
+        },
+        {
+          "position": "48",
+          "signals": [
+            "VCORE"
+          ]
+        },
+        {
+          "position": "5",
+          "signals": [
+            "PA31"
+          ]
+        },
+        {
+          "position": "6",
+          "signals": [
+            "VDD"
+          ]
+        },
+        {
+          "position": "7",
+          "signals": [
+            "VSS"
+          ]
+        },
+        {
+          "position": "8",
+          "signals": [
+            "PA2"
+          ]
+        },
+        {
+          "position": "9",
+          "signals": [
+            "PA3"
           ]
         }
       ]

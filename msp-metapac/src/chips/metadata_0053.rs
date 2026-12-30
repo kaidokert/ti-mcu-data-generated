@@ -132,11 +132,6 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
                 pf: Some(0u8),
             },
             PeripheralPin {
-                pin: "PA18",
-                signal: "IN-",
-                pf: Some(0u8),
-            },
-            PeripheralPin {
                 pin: "PA22",
                 signal: "OUT",
                 pf: Some(0u8),
@@ -314,7 +309,7 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
             PeripheralPin {
                 pin: "PA17",
                 signal: "CS1_POCI1",
-                pf: Some(5u8),
+                pf: Some(6u8),
             },
             PeripheralPin {
                 pin: "PA24",
@@ -324,7 +319,7 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
             PeripheralPin {
                 pin: "PA15",
                 signal: "CS2_POCI2",
-                pf: Some(3u8),
+                pf: Some(4u8),
             },
             PeripheralPin {
                 pin: "PA23",
@@ -347,17 +342,7 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
                 pf: Some(4u8),
             },
             PeripheralPin {
-                pin: "PA16",
-                signal: "POCI",
-                pf: Some(2u8),
-            },
-            PeripheralPin {
                 pin: "PA10",
-                signal: "POCI",
-                pf: Some(3u8),
-            },
-            PeripheralPin {
-                pin: "PA19",
                 signal: "POCI",
                 pf: Some(3u8),
             },
@@ -365,6 +350,16 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
                 pin: "PA4",
                 signal: "POCI",
                 pf: Some(3u8),
+            },
+            PeripheralPin {
+                pin: "PA16",
+                signal: "POCI",
+                pf: Some(4u8),
+            },
+            PeripheralPin {
+                pin: "PA19",
+                signal: "POCI",
+                pf: Some(4u8),
             },
             PeripheralPin {
                 pin: "PA26",
@@ -379,7 +374,7 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
             PeripheralPin {
                 pin: "PA17",
                 signal: "SCLK",
-                pf: Some(3u8),
+                pf: Some(4u8),
             },
         ],
         power_domain: PowerDomain::Pd1,
@@ -406,12 +401,12 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
                 pf: Some(6u8),
             },
             PeripheralPin {
-                pin: "PA16",
+                pin: "PA0",
                 signal: "FCC_IN",
-                pf: Some(4u8),
+                pf: Some(6u8),
             },
             PeripheralPin {
-                pin: "PA0",
+                pin: "PA16",
                 signal: "FCC_IN",
                 pf: Some(6u8),
             },
@@ -435,14 +430,14 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
         version: Some("v1"),
         pins: &[
             PeripheralPin {
-                pin: "PA16",
-                signal: "CCP0",
-                pf: Some(3u8),
-            },
-            PeripheralPin {
                 pin: "PA23",
                 signal: "CCP0",
                 pf: Some(4u8),
+            },
+            PeripheralPin {
+                pin: "PA16",
+                signal: "CCP0",
+                pf: Some(5u8),
             },
             PeripheralPin {
                 pin: "PA24",
@@ -524,15 +519,15 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
             PeripheralPin {
                 pin: "PA20",
                 signal: "CCP0",
-                pf: Some(3u8),
-            },
-            PeripheralPin {
-                pin: "PA17",
-                signal: "CCP0",
                 pf: Some(4u8),
             },
             PeripheralPin {
                 pin: "PA10",
+                signal: "CCP0",
+                pf: Some(5u8),
+            },
+            PeripheralPin {
+                pin: "PA17",
                 signal: "CCP0",
                 pf: Some(5u8),
             },
@@ -542,17 +537,17 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
                 pf: Some(2u8),
             },
             PeripheralPin {
+                pin: "PA11",
+                signal: "CCP1",
+                pf: Some(5u8),
+            },
+            PeripheralPin {
                 pin: "PA15",
                 signal: "CCP1",
-                pf: Some(4u8),
+                pf: Some(5u8),
             },
             PeripheralPin {
                 pin: "PA18",
-                signal: "CCP1",
-                pf: Some(4u8),
-            },
-            PeripheralPin {
-                pin: "PA11",
                 signal: "CCP1",
                 pf: Some(5u8),
             },
@@ -694,12 +689,12 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
         version: None,
         pins: &[
             PeripheralPin {
-                pin: "PA23",
+                pin: "PA21",
                 signal: "VREF+",
                 pf: Some(0u8),
             },
             PeripheralPin {
-                pin: "PA21",
+                pin: "PA23",
                 signal: "VREF-",
                 pf: Some(0u8),
             },
@@ -800,14 +795,17 @@ pub(crate) static INTERRUPT_GROUPS: &[InterruptGroup] = &[
 ];
 pub(crate) static DMA_CHANNELS: &[DmaChannel] = &[
     DmaChannel {
+        dma: 0,
         number: 0,
         full: true,
     },
     DmaChannel {
+        dma: 0,
         number: 1,
         full: false,
     },
     DmaChannel {
+        dma: 0,
         number: 2,
         full: false,
     },
